@@ -45,9 +45,9 @@
     {
      "at": 0,
      "on": "kai",
-     "size": "wide",
+     "size": "medium",
      "height": "chest",
-     "az": 40,
+     "az": -45,
      "follow": true
     },
     {
@@ -90,15 +90,6 @@
      "at": 0
     },
     {
-     "who": "zoe",
-     "do": "point",
-     "xy": [
-      3.5,
-      0.5
-     ],
-     "at": "w2"
-    },
-    {
      "who": "kai",
      "do": "face",
      "face": "worried",
@@ -106,7 +97,7 @@
     }
    ],
    "life": [
-    2,
+    0,
     0
    ],
    "shots": [
@@ -122,7 +113,9 @@
      "on": "kai",
      "over": "zoe",
      "side": "right",
-     "ots_size": 0.6
+     "ots_size": 0.6,
+     "ots_lateral": 1.8,
+     "ots_height": 5.4
     },
     {
      "at": "w7",
@@ -162,7 +155,7 @@
     }
    ],
    "life": [
-    2,
+    0,
     0
    ],
    "shots": [
