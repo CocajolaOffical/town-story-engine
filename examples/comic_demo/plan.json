@@ -1,0 +1,244 @@
+{
+ "style": "comic",
+ "cast": {
+  "kai": "kai",
+  "zoe": "zoe"
+ },
+ "beats": [
+  {
+   "text": "In this town, every lie makes you fall flat on your face.",
+   "set": "park",
+   "place": {
+    "kai": [
+     -9,
+     0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "run",
+     "to": [
+      0,
+      0
+     ],
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "kai",
+     "do": "fall",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "wide",
+     "height": "chest",
+     "az": 40,
+     "follow": true
+    },
+    {
+     "at": "w4",
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "follow": true
+    },
+    {
+     "at": "w8",
+     "on": "kai",
+     "size": "medium",
+     "height": "top",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Zoe asked Kai if he was scared of the dark.",
+   "set": "school_hall",
+   "place": {
+    "zoe": [
+     -3.5,
+     0.5,
+     -70
+    ],
+    "kai": [
+     3.5,
+     0.5,
+     70
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "point",
+     "xy": [
+      3.5,
+      0.5
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "worried",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w3",
+     "on": "kai",
+     "over": "zoe",
+     "side": "right",
+     "ots_size": 0.6
+    },
+    {
+     "at": "w7",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "Kai said no.",
+   "set": "school_hall",
+   "place": {
+    "zoe": [
+     -3.5,
+     0.5,
+     -70
+    ],
+    "kai": [
+     3.5,
+     0.5,
+     70
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "fall",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "xclose",
+     "height": "chest",
+     "az": -50
+    },
+    {
+     "at": "w2",
+     "on": "kai",
+     "size": "wide",
+     "height": "chest",
+     "az": -70
+    }
+   ]
+  },
+  {
+   "text": "Now the whole school knows.",
+   "set": "school_front",
+   "place": {
+    "kai": [
+     -1.5,
+     0.5,
+     20
+    ],
+    "zoe": [
+     2.5,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "get_up",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "blushing",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    4,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  }
+ ]
+}

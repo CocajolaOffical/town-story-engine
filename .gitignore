@@ -8,6 +8,7 @@ bounce/clips/*/
 pins/clips/*/
 !pins/clips/.keep
 bounce/out/
+assets/cutouts/
 cast_lineup.png
 *.log
 

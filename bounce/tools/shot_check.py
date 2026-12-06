@@ -194,7 +194,7 @@ def check(S, fps=12):
             continue
         seen = set()
         for subj in subs:                       # every subject of a group shot must read (face, not blocked)
-            others = [a for a in cast if a is not subj]
+            others = [a for a in cast if a is not subj and a is not info.get("fg")]   # ots: the shoulder is meant
             for t in (min(t1 - 0.02, t0 + 0.15), (t0 + t1) / 2):
                 for m in _shot_problems(S, t, cam, subj, others):
                     if len(subs) > 1 and m.startswith(("TINY", "EDGE: %s's head is at" % subj.name)):
@@ -270,4 +270,33 @@ def check(S, fps=12):
                     worst[(a.name, name)] = (t, ov)
     for (a, c), (t, ov) in worst.items():
         msgs.append("CLIP: %s overlaps a %s at %.2fs (%.2f studs)" % (a, c, t, ov))
+    return msgs
+
+
+def comic_rules(scenes):
+    """Camera rules of the comic style (from the 2D-characters-3D-camera method; warnings, not errors): a new angle at
+    least every 2 s, and somewhere in the video a top-down shot, an over-the-shoulder shot and an extreme close-up
+    into the eyes. scenes: the built beats, in order."""
+    msgs, have = [], {"top": False, "ots": False, "eyes": False}
+    for i, S in enumerate(scenes):
+        cuts = sorted(S.cuts, key=lambda c: c[0])
+        ends = [c[0] for c in cuts[1:]] + [S.duration]
+        for (t0, cam), t1 in zip(cuts, ends):
+            info = getattr(cam, "info", None) or {}
+            v = info.get("frame") or {}
+            if info.get("kind") == "ots":
+                have["ots"] = True
+            if v.get("el", 0.0) >= 60.0:
+                have["top"] = True
+            if v.get("dist") and v.get("fov") and 2 * v["dist"] * math.tan(math.radians(v["fov"]) / 2) <= 4.5:
+                have["eyes"] = True
+            if t1 - t0 > 2.05:
+                msgs.append("beat %d: shot %.1f-%.1fs is %.1fs long (comic style: a new angle every 2 s)"
+                            % (i, t0, t1, t1 - t0))
+    for k, how in (("top", '"height": "top" (top-down, looking straight down)'),
+                   ("ots", 'an over-the-shoulder shot ("ots")'),
+                   ("eyes", '"size": "xclose" (push into the eyes)')):
+        if not have[k]:
+            msgs.append("comic style: no %s shot anywhere: add one at a strong moment (%s)" %
+                        ({"top": "top-down", "ots": "over-the-shoulder", "eyes": "extreme close-up"}[k], how))
     return msgs

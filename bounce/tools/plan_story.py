@@ -18,11 +18,13 @@ plan.json
             {"who": "leo", "do": "face", "face": "love", "at": "w5"},
             {"who": "leo", "do": "fall", "at": "w9"}],                          fall: the IMPACT lands at that word
      "shots": [{"at": "w0", "on": "leo", "size": "medium", "height": "chest", "az": 45, "follow": true}],  optional
+                (over-the-shoulder: {"at": "w3", "on": "mia", "over": "leo", "side": "right"})
      "life": [4, 2],            extras: walkers, idle groups (default from the set; [0, 0] = nobody)
      "bus": "w2",               a school bus passes behind (school_front)
      "sfx": [["sparkle", "w5", 0.5]],
      "look": "hall_night"}      optional look override
-  ]
+  ],
+  "style": "comic"              optional: flat 2D comic characters (drawn by tools/cutout_cast.py) + ink outlines
 }
 
 "at": "wN" = start of the beat's N-th word (0-based), "wN+0.3" / "wN-0.2" offsets, or seconds from the beat start.
@@ -457,6 +459,8 @@ def build_beat(plan, i):
     S = anim.Scene("beat_%02d" % i, duration=(f1 - f0) / FPS, set_name=b.get("set", "baseplate"))
     if b.get("look"):
         S.look = b["look"]
+    if plan.p.get("style") == "comic":
+        S.chars = "cutout"                             # flat 2D puppets + ink outlines (STORY_PIPELINE "Comic style")
     cast = plan.p["cast"]
     who = set(b.get("place", {})) | {d["who"] for d in b.get("do", []) if "who" in d}
     actors = {}
@@ -877,7 +881,11 @@ def build_beat(plan, i):
             others = [x for x in actors.values() if x not in subj_list]
             c = None
             base_az = sh.get("az", 0)
-            for daz in (0, 45, -45, 90, -90, 135, -135):      # auto-rotate until no cast member blocks the lens
+            if sh.get("over") in actors and not isinstance(subj, list):     # over-the-shoulder: "over": "<who>"
+                c = C.ots(S, t, subj, actors[sh["over"]], side=sh.get("side", "right"),
+                          size=sh.get("ots_size", 0.30), move=sh.get("move", "push"), amount=sh.get("amount", 0.25))
+                others = []
+            for daz in ([] if c is not None else (0, 45, -45, 90, -90, 135, -135)):     # auto-rotate until no cast member blocks the lens
                 c = C.shot(S, t, subj, size=sh.get("size", "medium"), height=sh.get("height", "chest"),
                            az=base_az + daz, move=sh.get("move", "push"), amount=sh.get("amount", 0.25),
                            follow=sh.get("follow", False), pose_t=at(sh["pose_at"]) if "pose_at" in sh else None,
