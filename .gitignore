@@ -5,6 +5,8 @@ settings.json
 __pycache__/
 bounce/clips/*/
 !bounce/clips/.keep
+pins/clips/*/
+!pins/clips/.keep
 bounce/out/
 cast_lineup.png
 *.log

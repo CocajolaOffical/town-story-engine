@@ -1,0 +1,23 @@
+{
+ "title": "The Last Light",
+ "style": "flat 2D comic-book illustration, bold clean black ink outlines, flat colours with soft cel shading, stormy navy and amber palette, expressive faces, painterly backgrounds with real depth",
+ "aspect": "9:16", "resolution": "768P", "fps": 24, "max_usd": 5, "review": false,
+ "characters": {
+  "keeper": "an old lighthouse keeper, about seventy, thick white beard, bushy eyebrows, weathered kind face, bright yellow raincoat over a grey knitted sweater, dark blue wool cap"
+ },
+ "clips": [
+  {"id": "c1", "seconds": 10,
+   "move": "one continuous move: start straight above the lighthouse in the storm, swoop down and around the tower, glide in through the lamp-room window over the keeper's shoulder, then push right into his eyes",
+   "line": "For forty years, one old man lit this lamp every night, for a ship that never came home. Tonight, something answered.",
+   "action": false, "lipsync": false,
+   "events": ["the keeper turns the lamp on", "a tiny light blinks back far out at sea", "his eyes fill with tears"],
+   "pins": [
+    {"t": 0.0, "angle": "top-down", "prompt": "a lonely lighthouse on a black rock far below, huge waves crashing white around it, rain streaks, the lamp room glowing amber", "characters": []},
+    {"t": 2.0, "angle": "wide", "prompt": "the lighthouse tower from mid-air at the height of the lamp room, storm clouds behind, a small figure in a yellow raincoat visible through the lamp-room window", "characters": ["keeper"]},
+    {"t": 4.0, "angle": "over-shoulder", "prompt": "from behind the keeper's shoulder inside the lamp room, his hand on the big brass lever, the dark sea through the rain-streaked glass", "characters": ["keeper"]},
+    {"t": 6.0, "angle": "medium", "prompt": "the keeper lit by the bright lamp beam sweeping out to sea, he stares into the dark, far out on the horizon one tiny light blinks back", "characters": ["keeper"]},
+    {"t": 8.0, "angle": "close", "prompt": "the keeper's weathered face, lips parted in disbelief, amber light on his beard", "characters": ["keeper"]},
+    {"t": 10.0, "angle": "eyes", "prompt": "the keeper's eyes filling with tears, the tiny distant light reflected in them", "characters": ["keeper"]}
+   ]}
+ ]
+}

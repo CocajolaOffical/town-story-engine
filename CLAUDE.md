@@ -25,6 +25,7 @@ Most people using this folder are beginners: often young, often new to coding an
 | wants a video, has an idea or a script, says "make a video" | `make-town-video` |
 | wants ideas, a script, a hook or a title | `town-story-scripts` |
 | wants a new character, different clothes, their own avatar | `new-character` |
+| wants a "pin video": 2D comic-book characters with a 3D camera, made with AI models on Kie.ai (paid) | `make-pin-video` |
 
 If `settings.json` does not exist yet, the user has not been set up: start with the `setup` skill before anything else.
 
@@ -67,4 +68,5 @@ Full rules: **bounce/STORY_PIPELINE.md**. Read it before staging a video. The ma
 | `bounce/tools/plan_story.py` | plan.json format (docstring) -> animated segments |
 | `bounce/render/`, `bounce/render/setlib/` | sets (built-in and saved) |
 | `examples/demo/` | the smallest complete example (script.txt + plan.json) |
+| `pins/`, `pins/README.md` | pin videos (AI pictures + AI video via Kie.ai): `python pins/run.py ...`; example `examples/pin_demo/` |
 | `assets/` | characters, set models, sounds, textures, fonts |

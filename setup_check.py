@@ -172,6 +172,10 @@ def check_extras():
         ok("Roblox API key found (you can use any Roblox clothing for new characters)")
     else:
         note("No Roblox API key: new characters can only mix the bundled clothes (that's fine). See CHARACTERS.md")
+    if settings.key("KIE_API_KEY"):
+        ok("Kie.ai key found (paid pin videos: check it works with  python pins/kie.py credits)")
+    else:
+        note("No Kie.ai key: only needed for the paid pin videos (pins/README.md). Town videos don't need it")
     roblox = os.path.join(os.environ.get("LOCALAPPDATA", ""), "Roblox", "Versions") if WIN else \
         "/Applications/Roblox.app" if MAC else ""
     if roblox and os.path.exists(roblox):
