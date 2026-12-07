@@ -54,6 +54,7 @@
    1920
   ],
   "crf": 18,
+  "max_mbps": 12,
   "preset": "medium"
  },
  "output_dir": "docu/projects",

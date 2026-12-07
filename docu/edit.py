@@ -98,7 +98,9 @@ def render_video(s, proj, lang, assets, out_path, cfg, scale=1.0, fps=None, only
     if out_path:
         proc = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "%dx%d" % size,
                                  "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset", cfg["video"]["preset"],
-                                 "-crf", str(cfg["video"]["crf"]), "-pix_fmt", "yuv420p", "-movflags", "+faststart",
+                                 "-crf", str(cfg["video"]["crf"]),
+                                 "-maxrate", "%dM" % cfg["video"].get("max_mbps", 12),
+                                 "-bufsize", "%dM" % (2 * cfg["video"].get("max_mbps", 12)), "-pix_fmt", "yuv420p", "-movflags", "+faststart",
                                  out_path], stdin=subprocess.PIPE)
     k, t0, grabbed = 0, time.time(), {}
     for fi in frames:
