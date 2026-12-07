@@ -508,7 +508,7 @@ class TextOverlay:
             lay.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10 * u)))
             for i, s in enumerate(lines):
                 d.text((W / 2, y + i * lh), s, font=f, fill=rgb(self.st["accent"] if (big and i == 0) else self.st["ink"]),
-                       anchor="ma")
+                       anchor="ma", stroke_width=max(2, int(3 * u)), stroke_fill=(12, 10, 8, 255))
         return Layer(lay)
 
     def apply(self, img, t, dur):
