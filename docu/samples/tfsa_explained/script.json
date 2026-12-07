@@ -1,0 +1,688 @@
+{
+ "title": "The TFSA Explained: Contribution Room, Withdrawals and the 1% Mistake (Canada, 2026)",
+ "alt_titles": [
+  "How a TFSA Really Works in 2026 (Room, Limits, Withdrawals)",
+  "TFSA Rules Most Beginners Get Wrong"
+ ],
+ "category": "finance",
+ "format": "standard",
+ "language": "en",
+ "description": "What a Tax-Free Savings Account is, who can open one, how contribution room is calculated, what happens when you withdraw, and the over-contribution mistake that is taxed at 1% a month. Every rule comes from Canada Revenue Agency pages, linked below. Educational only: check your own room with your own records.",
+ "tags": [
+  "TFSA",
+  "TFSA explained",
+  "TFSA contribution room",
+  "TFSA 2026",
+  "tax-free savings account",
+  "TFSA limit",
+  "TFSA withdrawal",
+  "TFSA over-contribution",
+  "personal finance Canada",
+  "investing Canada",
+  "CRA"
+ ],
+ "pinned_comment": "All rules here come from the Canada Revenue Agency pages linked in the description (checked December 2026). The growth example assumes a steady 6% a year, which real investments do not deliver. What TFSA rule confused you the most?",
+ "thumbnail": {
+  "scene": "s01",
+  "text": "TFSA rules",
+  "sub": "room, withdrawals and the 1% mistake"
+ },
+ "sources": {
+  "cra_what": {
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/what.html",
+   "title": "What is a TFSA",
+   "publisher": "Canada Revenue Agency",
+   "type": "government",
+   "accessed": "2026-12-06"
+  },
+  "cra_open": {
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/opening.html",
+   "title": "Opening a TFSA",
+   "publisher": "Canada Revenue Agency",
+   "type": "government",
+   "accessed": "2026-12-07"
+  },
+  "cra_room": {
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/calculate-room.html",
+   "title": "Calculate your TFSA contribution room",
+   "publisher": "Canada Revenue Agency",
+   "type": "government",
+   "accessed": "2026-12-07"
+  },
+  "cra_over": {
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/overcontribute.html",
+   "title": "If you over-contribute to a TFSA",
+   "publisher": "Canada Revenue Agency",
+   "type": "government",
+   "accessed": "2026-12-07"
+  },
+  "cra_limits": {
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+   "title": "MP, DB, RRSP, DPSP, ALDA, TFSA limits, YMPE and the YAMPE",
+   "publisher": "Canada Revenue Agency",
+   "type": "government",
+   "accessed": "2026-12-07"
+  }
+ },
+ "claims": {
+  "c_what": {
+   "text": "A TFSA is a registered account that can hold cash savings and investments; contributions and income earned (interest, dividends, capital gains) are generally tax-free, even when withdrawn.",
+   "sources": [
+    "cra_what"
+   ],
+   "kind": "fact"
+  },
+  "c_not_deductible": {
+   "text": "Unlike an RRSP, contributions to a TFSA are not tax deductible.",
+   "sources": [
+    "cra_what"
+   ],
+   "kind": "fact"
+  },
+  "c_who": {
+   "text": "To open a TFSA you must be a resident of Canada for income tax purposes, be 18 or older and have a valid SIN; you do not need earned income.",
+   "sources": [
+    "cra_open"
+   ],
+   "kind": "fact"
+  },
+  "c_19": {
+   "text": "In some provinces and territories you must be 19 to enter a contract; you can then carry over the room of the year you turned 18.",
+   "sources": [
+    "cra_open"
+   ],
+   "kind": "fact"
+  },
+  "c_newres": {
+   "text": "For a new resident, contribution room only begins to accumulate in the year of residency.",
+   "sources": [
+    "cra_open"
+   ],
+   "kind": "fact"
+  },
+  "c_invest": {
+   "text": "Qualified investments include money, GICs, government and corporate bonds, mutual funds and securities listed on a designated stock exchange.",
+   "sources": [
+    "cra_open"
+   ],
+   "kind": "fact"
+  },
+  "c_limits": {
+   "text": "TFSA dollar limits: $5,000 (2009-2012), $5,500 (2013-2014), $10,000 (2015), $5,500 (2016-2018), $6,000 (2019-2022), $6,500 (2023), $7,000 (2024-2026); $7,500 announced for 2027.",
+   "sources": [
+    "cra_limits"
+   ],
+   "kind": "figure"
+  },
+  "c_2026": {
+   "text": "The TFSA dollar limit for 2026 is $7,000, added to room on January 1, 2026.",
+   "sources": [
+    "cra_room",
+    "cra_limits"
+   ],
+   "kind": "figure"
+  },
+  "c_formula": {
+   "text": "Available room = this year's dollar limit + unused room from previous years + withdrawals made the previous year - contributions already made this year.",
+   "sources": [
+    "cra_room"
+   ],
+   "kind": "fact"
+  },
+  "c_withdraw": {
+   "text": "A withdrawal is added back as new room on January 1 of the following year, not in the same year; contributions reduce room immediately.",
+   "sources": [
+    "cra_room"
+   ],
+   "kind": "fact"
+  },
+  "c_example": {
+   "text": "CRA example: Alex starts 2025 with $7,000 of room, contributes $1,000 and withdraws $4,000 in October; at the start of 2026 their room is $6,000 + $4,000 + $7,000 = $17,000.",
+   "sources": [
+    "cra_room"
+   ],
+   "kind": "figure"
+  },
+  "c_over": {
+   "text": "An excess amount in a TFSA is taxed at 1% per month for as long as it stays in the account; withdraw it as soon as possible and file a TFSA Return.",
+   "sources": [
+    "cra_over"
+   ],
+   "kind": "fact"
+  },
+  "c_records": {
+   "text": "The TFSA information in your CRA account is updated once a year in the spring; issuers report a year's transactions by the end of February; use your own records to calculate room.",
+   "sources": [
+    "cra_room",
+    "cra_over"
+   ],
+   "kind": "fact"
+  },
+  "c_exceptions": {
+   "text": "Withdrawals are tax-free as long as there are no excess amounts, non-resident contributions or non-permitted investments in the account.",
+   "sources": [
+    "cra_open"
+   ],
+   "kind": "fact"
+  },
+  "c_moira": {
+   "text": "CRA example: Moira relied on her CRA account on January 1, before her bank had reported the previous year's contributions, contributed $11,000 and ended up with a $4,000 excess subject to the tax on excess amounts.",
+   "sources": [
+    "cra_room"
+   ],
+   "kind": "figure"
+  },
+  "c_shared": {
+   "text": "Your available room is the total you can contribute whether you have one TFSA or several; consider statements from all issuers.",
+   "sources": [
+    "cra_room"
+   ],
+   "kind": "fact"
+  }
+ },
+ "contested": [],
+ "assumptions": [
+  "Total room since 2009 assumes someone who was 18 or older, a Canadian resident and had a SIN every year from 2009 to 2026, and never contributed (CRA dollar limits added up).",
+  "Room for someone who turned 18 in 2020: the dollar limits for 2020 to 2026 added up, no contributions.",
+  "The 1% tax example assumes the same $4,000 excess stays in the account for 3 full months (CRA applies 1% per month; deliberate over-contributions can have other consequences).",
+  "Growth example: $200 deposited at the end of every month for 20 years, a steady 6% a year compounded monthly, no fees. Real returns vary and can be negative. Kept inside a TFSA, the growth is generally tax-free.",
+  "Figures are rounded."
+ ],
+ "calcs": {
+  "room09": {
+   "fn": "tfsa_room",
+   "args": {
+    "eligible_from": 2009,
+    "year": 2026
+   }
+  },
+  "room20": {
+   "fn": "tfsa_room",
+   "args": {
+    "eligible_from": 2020,
+    "year": 2026
+   }
+  },
+  "lim26": {
+   "fn": "tfsa_limit",
+   "args": {
+    "year": 2026
+   }
+  },
+  "lim15": {
+   "fn": "tfsa_limit",
+   "args": {
+    "year": 2015
+   }
+  },
+  "alex": {
+   "fn": "tfsa_next_room",
+   "args": {
+    "unused": 6000,
+    "withdrawals": 4000,
+    "year": 2026
+   }
+  },
+  "tax": {
+   "fn": "tfsa_excess_tax",
+   "args": {
+    "excess": 4000,
+    "months": 3
+   }
+  },
+  "fv20": {
+   "fn": "fv_monthly",
+   "args": {
+    "pmt": 200,
+    "annual_rate": 0.06,
+    "years": 20
+   }
+  },
+  "dep20": {
+   "fn": "contributed",
+   "args": {
+    "pmt": 200,
+    "years": 20
+   }
+  },
+  "gro20": {
+   "fn": "growth_monthly",
+   "args": {
+    "pmt": 200,
+    "annual_rate": 0.06,
+    "years": 20
+   }
+  }
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "section": "hook",
+   "narration": "If you've been an adult living in Canada since 2009, you can have up to one hundred and nine thousand dollars of TFSA room this year.",
+   "numbers": [
+    {
+     "say": "$109,000",
+     "calc": "room09"
+    }
+   ],
+   "visual": {
+    "type": "stat",
+    "value": "$109,000",
+    "calc": "room09",
+    "label": "maximum TFSA room in 2026",
+    "sub": "eligible every year since 2009, never contributed"
+   },
+   "sfx": [
+    [
+     "whoosh_0",
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "s02",
+   "section": "context",
+   "retention": "the 1% mistake",
+   "narration": "And the one mistake the Canada Revenue Agency taxes at one percent a month.",
+   "claims": [
+    "c_over"
+   ],
+   "visual": {
+    "type": "title",
+    "title": "1% per month",
+    "subtitle": "the TFSA mistake to avoid"
+   }
+  },
+  {
+   "id": "s03",
+   "section": "context",
+   "chapter": "What a TFSA is",
+   "narration": "A TFSA, or tax-free savings account, is a registered account that can hold cash and investments. The money you put in, and the interest, dividends and capital gains it earns, are generally tax-free, even when you take them out.",
+   "claims": [
+    "c_what"
+   ],
+   "visual": {
+    "type": "text",
+    "items": [
+     "Holds cash and investments",
+     "Growth is generally tax-free",
+     "Withdrawals are generally tax-free too"
+    ]
+   }
+  },
+  {
+   "id": "s04",
+   "section": "context",
+   "retention": "a misleading name",
+   "narration": "The name is a little misleading. It's not just a savings account. According to the CRA, it can hold things like GICs, government and corporate bonds, mutual funds, and stocks listed on a designated exchange.",
+   "claims": [
+    "c_invest"
+   ],
+   "visual": {
+    "type": "text",
+    "items": [
+     "Cash",
+     "GICs",
+     "Government and corporate bonds",
+     "Mutual funds",
+     "Listed stocks"
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "section": "context",
+   "narration": "There's a trade-off. Unlike an RRSP, the money you put into a TFSA is not tax deductible. You don't get a tax break going in. The benefit comes later, on the growth.",
+   "claims": [
+    "c_not_deductible"
+   ],
+   "visual": {
+    "type": "text",
+    "items": [
+     "RRSP: contributions are tax deductible",
+     "TFSA: no deduction going in, tax-free growth and withdrawals"
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "section": "story",
+   "chapter": "Who can open one",
+   "narration": "To open one, you need three things: be a resident of Canada for tax purposes, be eighteen or older, and have a valid social insurance number. You don't need a job or earned income.",
+   "claims": [
+    "c_who"
+   ],
+   "visual": {
+    "type": "text",
+    "items": [
+     "Resident of Canada for tax purposes",
+     "18 or older",
+     "A valid Social Insurance Number"
+    ]
+   },
+   "retention": "three conditions"
+  },
+  {
+   "id": "s07",
+   "section": "story",
+   "narration": "In provinces where you must be nineteen to sign a contract, you wait until nineteen, but you keep the room from the year you turned eighteen. And if you move to Canada, your room only starts building in the year you become a resident.",
+   "claims": [
+    "c_19",
+    "c_newres"
+   ],
+   "visual": {
+    "type": "text",
+    "items": [
+     "Age of majority 19? You keep the room from age 18",
+     "New resident? Room starts the year you arrive"
+    ]
+   }
+  },
+  {
+   "id": "s08",
+   "section": "story",
+   "chapter": "Contribution room",
+   "retention": "the yearly limits",
+   "narration": "Every year, the government sets a dollar limit, and it's added to your room on January first. It started at five thousand dollars in 2009, jumped to ten thousand for one year in 2015, and it's seven thousand dollars in 2026.",
+   "claims": [
+    "c_limits",
+    "c_2026"
+   ],
+   "numbers": [
+    {
+     "say": "$10,000",
+     "calc": "lim15"
+    },
+    {
+     "say": "$7,000",
+     "calc": "lim26"
+    }
+   ],
+   "visual": {
+    "type": "chart",
+    "kind": "line",
+    "title": "TFSA dollar limit by year (CRA)",
+    "unit": "$",
+    "x": [
+     2009,
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "series": [
+     {
+      "label": "Dollar limit",
+      "values": [
+       5000,
+       5000,
+       5000,
+       5000,
+       5500,
+       5500,
+       10000,
+       5500,
+       5500,
+       5500,
+       6000,
+       6000,
+       6000,
+       6000,
+       6500,
+       7000,
+       7000,
+       7000
+      ]
+     }
+    ]
+   },
+   "min_seconds": 14
+  },
+  {
+   "id": "s09",
+   "section": "story",
+   "narration": "Unused room carries forward forever. So if you were eligible every year since 2009 and never contributed, your room in 2026 adds up to one hundred and nine thousand dollars. If you turned eighteen in 2020, it's forty-five thousand five hundred.",
+   "claims": [
+    "c_formula"
+   ],
+   "numbers": [
+    {
+     "say": "$109,000",
+     "calc": "room09"
+    },
+    {
+     "say": "$45,500",
+     "calc": "room20"
+    }
+   ],
+   "visual": {
+    "type": "chart",
+    "kind": "bars",
+    "title": "Room in 2026 if you never contributed",
+    "items": [
+     {
+      "label": "Eligible since 2009",
+      "calc": "room09"
+     },
+     {
+      "label": "Turned 18 in 2020",
+      "calc": "room20"
+     }
+    ],
+    "at": 0.3
+   }
+  },
+  {
+   "id": "s10",
+   "section": "story",
+   "narration": "The CRA's formula is simple: this year's limit, plus unused room from earlier years, plus anything you withdrew last year, minus what you've already put in this year.",
+   "claims": [
+    "c_formula"
+   ],
+   "visual": {
+    "type": "text",
+    "items": [
+     "This year's dollar limit",
+     "+ unused room from earlier years",
+     "+ last year's withdrawals",
+     "− this year's contributions"
+    ]
+   },
+   "retention": "the formula"
+  },
+  {
+   "id": "s11",
+   "section": "story",
+   "chapter": "Withdrawals",
+   "narration": "That third line is where people get caught. When you withdraw money, you do get the room back, but not right away. It comes back on January first of the next year.",
+   "claims": [
+    "c_withdraw"
+   ],
+   "visual": {
+    "type": "title",
+    "title": "Withdraw now, room back next January",
+    "subtitle": "CRA rule"
+   }
+  },
+  {
+   "id": "s12",
+   "section": "story",
+   "narration": "Here's the CRA's own example. Alex starts 2025 with seven thousand dollars of room and puts in one thousand. In October, Alex takes out four thousand. That doesn't add room in 2025. But on January first, 2026, Alex has six thousand of unused room, plus the four thousand withdrawal, plus the new seven thousand dollar limit: seventeen thousand dollars.",
+   "claims": [
+    "c_example"
+   ],
+   "numbers": [
+    {
+     "say": "$17,000",
+     "calc": "alex"
+    }
+   ],
+   "visual": {
+    "type": "stat",
+    "value": "$17,000",
+    "calc": "alex",
+    "label": "Alex's room on January 1, 2026",
+    "sub": "$6,000 unused + $4,000 withdrawn in 2025 + $7,000 new limit"
+   },
+   "min_seconds": 15,
+   "retention": "the real example"
+  },
+  {
+   "id": "s13",
+   "section": "story",
+   "chapter": "The 1% mistake",
+   "retention": "the penalty",
+   "narration": "If you put back money you withdrew before your room returns, you can end up over the limit. The CRA taxes any excess at one percent per month, for as long as it stays in the account. Leave a four thousand dollar excess in for three months, and that's about one hundred and twenty dollars.",
+   "claims": [
+    "c_over"
+   ],
+   "numbers": [
+    {
+     "say": "$120",
+     "calc": "tax"
+    }
+   ],
+   "visual": {
+    "type": "stat",
+    "value": "$120",
+    "calc": "tax",
+    "label": "tax on a $4,000 excess left for 3 months",
+    "sub": "1% per month (CRA). Withdraw the excess as soon as possible."
+   }
+  },
+  {
+   "id": "s14",
+   "section": "story",
+   "narration": "And don't rely only on the room shown in your CRA account. The CRA updates it once a year, in the spring, after banks report the previous year's transactions. The agency itself says to calculate your room from your own records.",
+   "claims": [
+    "c_records"
+   ],
+   "visual": {
+    "type": "text",
+    "items": [
+     "CRA account: updated once a year, in spring",
+     "Your own records: up to date",
+     "Check with every TFSA you hold"
+    ]
+   }
+  },
+  {
+   "id": "s15",
+   "section": "story",
+   "retention": "a real-looking mistake",
+   "narration": "The CRA gives an example of exactly this. Moira, a young Canadian, checks the room shown in the CRA account on January first. It doesn't yet include the contributions made the year before, because the bank hasn't reported them. Moira trusts the number, puts in eleven thousand dollars, and ends up four thousand dollars over the limit.",
+   "claims": [
+    "c_moira"
+   ],
+   "visual": {
+    "type": "stat",
+    "value": "$4,000",
+    "label": "over the limit",
+    "sub": "CRA example: room shown in January was out of date"
+   }
+  },
+  {
+   "id": "s16",
+   "section": "story",
+   "narration": "One more detail. Your room is shared across all your TFSAs. Having accounts at two banks does not give you twice the room, so add up the statements from every account you hold.",
+   "claims": [
+    "c_shared"
+   ],
+   "visual": {
+    "type": "title",
+    "title": "One room, all accounts",
+    "subtitle": "two TFSAs do not mean double the room"
+   }
+  },
+  {
+   "id": "s17",
+   "section": "story",
+   "chapter": "Why it matters",
+   "retention": "a growth example",
+   "narration": "Why does the tax-free part matter? Say you invest two hundred dollars a month for twenty years, at a steady six percent. You'd put in forty-eight thousand dollars, and end up with about ninety-two thousand. Inside a TFSA, the forty-four thousand of growth is generally yours to keep, tax-free.",
+   "numbers": [
+    {
+     "say": "$48,000",
+     "calc": "dep20"
+    },
+    {
+     "say": "$92,000",
+     "calc": "fv20",
+     "round": 1000
+    },
+    {
+     "say": "$44,000",
+     "calc": "gro20",
+     "round": 1000
+    }
+   ],
+   "claims": [
+    "c_what"
+   ],
+   "visual": {
+    "type": "chart",
+    "kind": "donut",
+    "title": "$200 a month for 20 years at 6%",
+    "parts": [
+     {
+      "label": "Your deposits",
+      "calc": "dep20"
+     },
+     {
+      "label": "Growth (generally tax-free in a TFSA)",
+      "calc": "gro20"
+     }
+    ]
+   },
+   "min_seconds": 14
+  },
+  {
+   "id": "s18",
+   "section": "story",
+   "narration": "Notice the word generally. Withdrawals stay tax-free only if there are no excess amounts, no contributions made while you were a non-resident, and no investments the rules don't allow.",
+   "claims": [
+    "c_exceptions"
+   ],
+   "visual": {
+    "type": "text",
+    "items": [
+     "No excess amounts",
+     "No contributions while a non-resident",
+     "No non-permitted investments"
+    ]
+   }
+  },
+  {
+   "id": "s19",
+   "section": "conclusion",
+   "chapter": "Recap",
+   "narration": "So: your room grows every January. Withdrawals come back the following year, not right away. And going over the limit costs one percent a month. Every rule in this video links to the CRA page it comes from, in the description.",
+   "claims": [
+    "c_withdraw",
+    "c_over"
+   ],
+   "visual": {
+    "type": "text",
+    "items": [
+     "Room grows every January 1",
+     "Withdrawals come back next year",
+     "Over the limit: 1% per month"
+    ]
+   },
+   "min_seconds": 10
+  }
+ ]
+}

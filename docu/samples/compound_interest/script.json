@@ -1,0 +1,879 @@
+{
+ "title": "Compound Interest: What $200 a Month Can Become in 40 Years (and What That Number Leaves Out)",
+ "alt_titles": [
+  "$200 a Month for 40 Years: The Real Math of Compound Interest",
+  "Why Starting Early Beats Investing More: Compound Interest Explained (Canada)"
+ ],
+ "category": "finance",
+ "format": "standard",
+ "language": "en",
+ "description": "How compound interest works, step by step, with one example: $200 a month for 40 years at a steady 6% a year. We show where the money comes from, why time matters more than the amount, and how returns, inflation, fees and taxes change the result. Every number is calculated from the assumptions listed below.",
+ "tags": [
+  "compound interest",
+  "compound interest explained",
+  "investing for beginners",
+  "personal finance Canada",
+  "TFSA",
+  "saving money",
+  "rule of 72",
+  "inflation",
+  "investment fees",
+  "financial literacy",
+  "Canada"
+ ],
+ "pinned_comment": "All figures use the same assumptions: $200 deposited at the end of each month, a steady 6% yearly return compounded monthly, no fees, taxes or inflation unless a scene says otherwise. Real returns go up and down. Which assumption would you change first?",
+ "thumbnail": {
+  "scene": "s06",
+  "text": "$200 a month",
+  "sub": "40 years at 6%: about $398,000 (before fees, tax, inflation)"
+ },
+ "sources": {
+  "fcac_goals": {
+   "url": "https://www.canada.ca/en/financial-consumer-agency/services/savings-investments/savings-investment-goals.html",
+   "title": "Setting savings and investment goals",
+   "publisher": "Financial Consumer Agency of Canada",
+   "type": "government",
+   "accessed": "2026-12-06"
+  },
+  "fcac_basics": {
+   "url": "https://www.canada.ca/en/financial-consumer-agency/services/savings-investments/investing-basics.html",
+   "title": "Basics of investing",
+   "publisher": "Financial Consumer Agency of Canada",
+   "type": "government",
+   "accessed": "2026-12-06"
+  },
+  "boc": {
+   "url": "https://www.bankofcanada.ca/rates/indicators/key-variables/inflation-control-target/",
+   "title": "Inflation-control target",
+   "publisher": "Bank of Canada",
+   "type": "government",
+   "accessed": "2026-12-06"
+  },
+  "cra_tfsa": {
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/what.html",
+   "title": "What is a TFSA",
+   "publisher": "Canada Revenue Agency",
+   "type": "government",
+   "accessed": "2026-12-06"
+  }
+ },
+ "claims": {
+  "c_risk": {
+   "text": "Investments can lose money when markets decline; higher potential returns come with risk.",
+   "sources": [
+    "fcac_goals"
+   ],
+   "kind": "fact"
+  },
+  "c_inflation_risk": {
+   "text": "One investment risk is that value does not keep up with inflation.",
+   "sources": [
+    "fcac_goals"
+   ],
+   "kind": "fact"
+  },
+  "c_boc": {
+   "text": "The Bank of Canada's inflation-control target is the 2% midpoint of a 1% to 3% range.",
+   "sources": [
+    "boc"
+   ],
+   "kind": "fact"
+  },
+  "c_fees": {
+   "text": "Investment costs may impact your return on investment.",
+   "sources": [
+    "fcac_basics"
+   ],
+   "kind": "fact"
+  },
+  "c_taxes": {
+   "text": "You may need to pay tax on investment income; rules differ by investment type.",
+   "sources": [
+    "fcac_basics"
+   ],
+   "kind": "fact"
+  },
+  "c_tfsa": {
+   "text": "Income earned in a TFSA (interest, dividends, capital gains) is generally tax-free, even when withdrawn.",
+   "sources": [
+    "cra_tfsa"
+   ],
+   "kind": "fact"
+  },
+  "c_debt": {
+   "text": "You're generally better off paying down debt first, because the interest on debt is usually more than what you can earn by investing.",
+   "sources": [
+    "fcac_goals"
+   ],
+   "kind": "fact"
+  }
+ },
+ "contested": [],
+ "assumptions": [
+  "$200 deposited at the end of every month (480 deposits over 40 years: $96,000 in total).",
+  "A steady 6% average yearly return, compounded monthly (0.5% a month), every year. Real returns vary from year to year and can be negative.",
+  "No fees, no taxes and no inflation, except in the scenes that show their effect.",
+  "Inflation example: 2% a year (the Bank of Canada's target midpoint), used as an illustration, not a forecast.",
+  "Fee example: a 2% yearly fee is treated as lowering a 6% return to 4% (a simplification).",
+  "Lump-sum example: $10,000 invested once and left for 40 years at 6%, compounded once a year or monthly, no further deposits.",
+  "Casey example: the $32,776 built up after 10 years is left invested for 30 more years at 6% compounded monthly, with no new deposits.",
+  "Alex, Sam and Jordan are hypothetical examples. Figures are rounded."
+ ],
+ "calcs": {
+  "k6": {
+   "fn": "fv_monthly",
+   "args": {
+    "pmt": 200,
+    "annual_rate": 0.06,
+    "years": 40
+   }
+  },
+  "k4": {
+   "fn": "fv_monthly",
+   "args": {
+    "pmt": 200,
+    "annual_rate": 0.04,
+    "years": 40
+   }
+  },
+  "k8": {
+   "fn": "fv_monthly",
+   "args": {
+    "pmt": 200,
+    "annual_rate": 0.08,
+    "years": 40
+   }
+  },
+  "dep": {
+   "fn": "contributed",
+   "args": {
+    "pmt": 200,
+    "years": 40
+   }
+  },
+  "dep1": {
+   "fn": "contributed",
+   "args": {
+    "pmt": 200,
+    "years": 1
+   }
+  },
+  "gro": {
+   "fn": "growth_monthly",
+   "args": {
+    "pmt": 200,
+    "annual_rate": 0.06,
+    "years": 40
+   }
+  },
+  "g1": {
+   "fn": "growth_in_year",
+   "args": {
+    "pmt": 200,
+    "annual_rate": 0.06,
+    "year": 1
+   }
+  },
+  "g40": {
+   "fn": "growth_in_year",
+   "args": {
+    "pmt": 200,
+    "annual_rate": 0.06,
+    "year": 40
+   }
+  },
+  "cross": {
+   "fn": "growth_passes_deposits",
+   "args": {
+    "pmt": 200,
+    "annual_rate": 0.06
+   }
+  },
+  "r72": {
+   "fn": "rule_of_72",
+   "args": {
+    "annual_rate": 0.06
+   }
+  },
+  "dbl": {
+   "fn": "years_to_double",
+   "args": {
+    "annual_rate": 0.06,
+    "per_year": 12
+   }
+  },
+  "sam": {
+   "fn": "fv_monthly",
+   "args": {
+    "pmt": 200,
+    "annual_rate": 0.06,
+    "years": 30
+   }
+  },
+  "jordan": {
+   "fn": "fv_monthly",
+   "args": {
+    "pmt": 400,
+    "annual_rate": 0.06,
+    "years": 20
+   }
+  },
+  "jdep": {
+   "fn": "contributed",
+   "args": {
+    "pmt": 400,
+    "years": 20
+   }
+  },
+  "real": {
+   "fn": "real_value",
+   "args": {
+    "amount": 398298.15,
+    "inflation": 0.02,
+    "years": 40
+   }
+  },
+  "c10": {
+   "fn": "fv_monthly",
+   "args": {
+    "pmt": 200,
+    "annual_rate": 0.06,
+    "years": 10
+   }
+  },
+  "cdep": {
+   "fn": "contributed",
+   "args": {
+    "pmt": 200,
+    "years": 10
+   }
+  },
+  "casey": {
+   "fn": "fv_lump",
+   "args": {
+    "pv": 32775.87,
+    "annual_rate": 0.06,
+    "years": 30,
+    "per_year": 12
+   }
+  },
+  "ly": {
+   "fn": "fv_lump",
+   "args": {
+    "pv": 10000,
+    "annual_rate": 0.06,
+    "years": 40,
+    "per_year": 1
+   }
+  },
+  "lm": {
+   "fn": "fv_lump",
+   "args": {
+    "pv": 10000,
+    "annual_rate": 0.06,
+    "years": 40,
+    "per_year": 12
+   }
+  },
+  "k400": {
+   "fn": "fv_monthly",
+   "args": {
+    "pmt": 400,
+    "annual_rate": 0.06,
+    "years": 40
+   }
+  }
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "section": "hook",
+   "chapter": "The $200 question",
+   "narration": "Two hundred dollars a month, for forty years, at a steady six percent, grows to about three hundred and ninety-eight thousand dollars. You only put in ninety-six thousand.",
+   "numbers": [
+    {
+     "say": "$398,000",
+     "calc": "k6",
+     "round": 1000
+    },
+    {
+     "say": "$96,000",
+     "calc": "dep"
+    }
+   ],
+   "visual": {
+    "type": "stat",
+    "value": "$398,298",
+    "calc": "k6",
+    "label": "from $200 a month for 40 years",
+    "sub": "6% a year, compounded monthly. Before fees, taxes and inflation."
+   },
+   "sfx": [
+    [
+     "whoosh_0",
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "s02",
+   "section": "context",
+   "retention": "the open question",
+   "narration": "So where does the other three hundred thousand come from? Let's take it apart, with every assumption on the table.",
+   "numbers": [
+    {
+     "say": "$300,000",
+     "calc": "gro",
+     "round": 10000
+    }
+   ],
+   "visual": {
+    "type": "chart",
+    "kind": "donut",
+    "title": "Where the $398,298 comes from",
+    "parts": [
+     {
+      "label": "Your deposits",
+      "calc": "dep"
+     },
+     {
+      "label": "Growth",
+      "calc": "gro"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "section": "context",
+   "chapter": "How compounding works",
+   "narration": "Compound growth means your returns start earning returns of their own. Each month, the account earns a little on everything already in it, including last month's growth.",
+   "visual": {
+    "type": "text",
+    "items": [
+     "You deposit money",
+     "It earns a return",
+     "Next month, the return earns a return too"
+    ]
+   }
+  },
+  {
+   "id": "s04",
+   "section": "context",
+   "narration": "In the first year, your deposits add up to two thousand four hundred dollars, and they earn just sixty-seven dollars. That's not exciting. It's the reason many people give up early.",
+   "numbers": [
+    {
+     "say": "$2,400",
+     "calc": "dep1"
+    },
+    {
+     "say": "$67",
+     "calc": "g1"
+    }
+   ],
+   "visual": {
+    "type": "stat",
+    "value": "$67",
+    "calc": "g1",
+    "label": "growth in year one",
+    "sub": "on $2,400 of deposits"
+   }
+  },
+  {
+   "id": "s05",
+   "section": "story",
+   "retention": "a surprising number",
+   "narration": "But in year forty, the same account earns about twenty-three thousand dollars in a single year. You still only add two thousand four hundred.",
+   "numbers": [
+    {
+     "say": "$23,000",
+     "calc": "g40",
+     "round": 1000
+    },
+    {
+     "say": "$2,400",
+     "calc": "dep1"
+    }
+   ],
+   "visual": {
+    "type": "stat",
+    "value": "$23,063",
+    "calc": "g40",
+    "label": "growth in year 40 alone",
+    "sub": "you add $2,400 that year"
+   },
+   "sfx": [
+    [
+     "ui_pop_1",
+     0.2
+    ]
+   ]
+  },
+  {
+   "id": "s06",
+   "section": "story",
+   "chapter": "The 40-year picture",
+   "narration": "Here is the whole picture. The blue area is the money you put in. It climbs in a straight line. The green area is the total value. For years, the two stay close together. Then the curve bends upward, and keeps bending.",
+   "numbers": [
+    {
+     "say": "$398,298",
+     "calc": "k6"
+    }
+   ],
+   "visual": {
+    "type": "chart",
+    "kind": "growth",
+    "calc": "k6",
+    "title": "$200 a month at 6%",
+    "at": 0.05,
+    "dur": 0.85
+   },
+   "min_seconds": 14
+  },
+  {
+   "id": "s07",
+   "section": "story",
+   "retention": "the turning point",
+   "narration": "In year twenty-two, the growth passes your deposits. From that point on, your money is doing more of the work than you are.",
+   "numbers": [
+    {
+     "say": "22",
+     "calc": "cross"
+    }
+   ],
+   "visual": {
+    "type": "stat",
+    "value": "Year 22",
+    "label": "growth passes your deposits",
+    "sub": "same assumptions: $200 a month at 6%"
+   }
+  },
+  {
+   "id": "s08",
+   "section": "story",
+   "narration": "There's a quick rule of thumb for this. Divide seventy-two by the yearly return, and you get roughly how many years it takes money to double. At six percent, that's about twelve years. With monthly compounding, the exact answer is closer to eleven and a half.",
+   "numbers": [
+    {
+     "say": "12",
+     "calc": "r72"
+    },
+    {
+     "say": "11.6",
+     "calc": "dbl",
+     "round": 0.1
+    }
+   ],
+   "visual": {
+    "type": "text",
+    "items": [
+     "Rule of 72: 72 ÷ 6 = about 12 years to double",
+     "Exact, compounded monthly: about 11.6 years"
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "section": "story",
+   "narration": "If you want to check this yourself, the idea is simple. Each month, the balance grows by half a percent, which is six percent divided by twelve. Then the new deposit is added. Repeat that four hundred and eighty times, and you get the same three hundred and ninety-eight thousand dollars. Any spreadsheet's future value function does exactly this.",
+   "numbers": [
+    {
+     "say": "$398,000",
+     "calc": "k6",
+     "round": 1000
+    }
+   ],
+   "visual": {
+    "type": "text",
+    "items": [
+     "Each month: balance × 1.005",
+     "Then add the $200 deposit",
+     "Repeat 480 times: about $398,298"
+    ]
+   },
+   "retention": "check it yourself"
+  },
+  {
+   "id": "s10",
+   "section": "story",
+   "retention": "a small surprise",
+   "narration": "Does it matter how often interest compounds? Less than you might think. Ten thousand dollars left alone for forty years at six percent grows to about one hundred and three thousand if it compounds once a year, and about one hundred and ten thousand if it compounds monthly. The rate and the time do most of the work.",
+   "numbers": [
+    {
+     "say": "$103,000",
+     "calc": "ly",
+     "round": 1000
+    },
+    {
+     "say": "$110,000",
+     "calc": "lm",
+     "round": 1000
+    }
+   ],
+   "visual": {
+    "type": "chart",
+    "kind": "bars",
+    "title": "$10,000 for 40 years at 6%",
+    "items": [
+     {
+      "label": "Compounded once a year",
+      "calc": "ly",
+      "round": 1000
+     },
+     {
+      "label": "Compounded monthly",
+      "calc": "lm",
+      "round": 1000
+     }
+    ],
+    "at": 0.35
+   },
+   "min_seconds": 14
+  },
+  {
+   "id": "s11",
+   "section": "story",
+   "chapter": "Time beats money",
+   "retention": "a comparison",
+   "narration": "Now compare three people. Alex invests two hundred a month for forty years. Sam waits ten years, then invests the same amount for thirty. Jordan waits twenty years, then invests double, four hundred a month, for twenty.",
+   "numbers": [
+    {
+     "say": "$398,000",
+     "calc": "k6",
+     "round": 1000
+    },
+    {
+     "say": "$201,000",
+     "calc": "sam",
+     "round": 1000
+    },
+    {
+     "say": "$185,000",
+     "calc": "jordan",
+     "round": 1000
+    }
+   ],
+   "visual": {
+    "type": "chart",
+    "kind": "bars",
+    "title": "Same 6% return, different start",
+    "items": [
+     {
+      "label": "Alex: $200/month, 40 years",
+      "calc": "k6",
+      "round": 1000
+     },
+     {
+      "label": "Sam: $200/month, 30 years",
+      "calc": "sam",
+      "round": 1000
+     },
+     {
+      "label": "Jordan: $400/month, 20 years",
+      "calc": "jordan",
+      "round": 1000
+     }
+    ],
+    "at": 0.35
+   },
+   "min_seconds": 15
+  },
+  {
+   "id": "s12",
+   "section": "story",
+   "narration": "Alex ends with about three hundred and ninety-eight thousand. Sam, about two hundred and one thousand. Jordan deposited exactly the same ninety-six thousand dollars as Alex, but ends with about one hundred and eighty-five thousand.",
+   "numbers": [
+    {
+     "say": "$398,000",
+     "calc": "k6",
+     "round": 1000
+    },
+    {
+     "say": "$201,000",
+     "calc": "sam",
+     "round": 1000
+    },
+    {
+     "say": "$96,000",
+     "calc": "jdep"
+    },
+    {
+     "say": "$185,000",
+     "calc": "jordan",
+     "round": 1000
+    }
+   ],
+   "visual": {
+    "type": "text",
+    "items": [
+     "Alex put in $96,000: about $398,000",
+     "Jordan put in $96,000: about $185,000"
+    ]
+   }
+  },
+  {
+   "id": "s13",
+   "section": "story",
+   "narration": "Same deposits, less than half the result. The extra years did more than the extra money.",
+   "visual": {
+    "type": "title",
+    "title": "Time did more than money",
+    "subtitle": "in this example"
+   }
+  },
+  {
+   "id": "s14",
+   "section": "story",
+   "narration": "Putting in more does help, of course. Doubling the deposit to four hundred dollars a month, for the same forty years, doubles the result, to about seven hundred and ninety-seven thousand. But notice the difference: more money scales the result, while more time multiplies it.",
+   "numbers": [
+    {
+     "say": "$797,000",
+     "calc": "k400",
+     "round": 1000
+    }
+   ],
+   "visual": {
+    "type": "stat",
+    "value": "$796,596",
+    "calc": "k400",
+    "label": "$400 a month for 40 years at 6%",
+    "sub": "double the deposit, double the result"
+   },
+   "retention": "more money or more time"
+  },
+  {
+   "id": "s15",
+   "section": "story",
+   "retention": "a twist",
+   "narration": "Here's an even stranger case. Casey invests two hundred a month for only the first ten years, twenty-four thousand dollars in total, then stops and never adds another cent. After ten years the account holds about thirty-three thousand. Left alone for thirty more years, it grows to about one hundred and ninety-seven thousand. That's more than Jordan, who put in four times as much money.",
+   "numbers": [
+    {
+     "say": "$24,000",
+     "calc": "cdep"
+    },
+    {
+     "say": "$33,000",
+     "calc": "c10",
+     "round": 1000
+    },
+    {
+     "say": "$197,000",
+     "calc": "casey",
+     "round": 1000
+    }
+   ],
+   "visual": {
+    "type": "chart",
+    "kind": "bars",
+    "title": "Money in vs. money at the end (6%)",
+    "items": [
+     {
+      "label": "Casey: $24,000 in, first 10 years",
+      "calc": "casey",
+      "round": 1000
+     },
+     {
+      "label": "Jordan: $96,000 in, last 20 years",
+      "calc": "jordan",
+      "round": 1000
+     }
+    ],
+    "at": 0.55
+   },
+   "min_seconds": 16
+  },
+  {
+   "id": "s16",
+   "section": "story",
+   "chapter": "What the number leaves out",
+   "retention": "the catch",
+   "narration": "Now the honest part. That three hundred and ninety-eight thousand dollar figure assumes a steady six percent, every single year, with no fees, no taxes and no inflation. Real life has all four.",
+   "numbers": [
+    {
+     "say": "$398,000",
+     "calc": "k6",
+     "round": 1000
+    }
+   ],
+   "visual": {
+    "type": "text",
+    "items": [
+     "Returns go up and down",
+     "Inflation lowers what money buys",
+     "Fees lower your return",
+     "Taxes depend on the account"
+    ]
+   }
+  },
+  {
+   "id": "s17",
+   "section": "story",
+   "narration": "Returns are never steady. Markets rise and fall, and some years lose money. Here's how much the result moves if the average is four or eight percent instead of six: from about two hundred and thirty-six thousand, to almost seven hundred thousand.",
+   "claims": [
+    "c_risk"
+   ],
+   "numbers": [
+    {
+     "say": "$236,000",
+     "calc": "k4",
+     "round": 1000
+    },
+    {
+     "say": "$700,000",
+     "calc": "k8",
+     "round": 10000
+    }
+   ],
+   "visual": {
+    "type": "chart",
+    "kind": "bars",
+    "title": "Same deposits, different average returns",
+    "items": [
+     {
+      "label": "4% a year",
+      "calc": "k4",
+      "round": 1000
+     },
+     {
+      "label": "6% a year",
+      "calc": "k6",
+      "round": 1000
+     },
+     {
+      "label": "8% a year",
+      "calc": "k8",
+      "round": 1000
+     }
+    ],
+    "at": 0.3
+   },
+   "min_seconds": 14
+  },
+  {
+   "id": "s18",
+   "section": "story",
+   "retention": "inflation",
+   "narration": "Inflation matters too. If prices rise two percent a year, the Bank of Canada's target, then three hundred and ninety-eight thousand dollars in forty years buys roughly what one hundred and eighty thousand buys today.",
+   "claims": [
+    "c_boc",
+    "c_inflation_risk"
+   ],
+   "numbers": [
+    {
+     "say": "$398,000",
+     "calc": "k6",
+     "round": 1000
+    },
+    {
+     "say": "$180,000",
+     "calc": "real",
+     "round": 1000
+    }
+   ],
+   "visual": {
+    "type": "stat",
+    "value": "$180,385",
+    "calc": "real",
+    "label": "in today's money",
+    "sub": "$398,298 after 40 years of 2% inflation"
+   }
+  },
+  {
+   "id": "s19",
+   "section": "story",
+   "narration": "Fees work like compounding in reverse. A fund charging two percent a year on a six percent return leaves you with roughly four. Over forty years, that's the gap between about three hundred and ninety-eight thousand, and two hundred and thirty-six thousand.",
+   "claims": [
+    "c_fees"
+   ],
+   "numbers": [
+    {
+     "say": "$398,000",
+     "calc": "k6",
+     "round": 1000
+    },
+    {
+     "say": "$236,000",
+     "calc": "k4",
+     "round": 1000
+    }
+   ],
+   "visual": {
+    "type": "chart",
+    "kind": "bars",
+    "title": "A 2% yearly fee (simplified)",
+    "items": [
+     {
+      "label": "6%, no fee",
+      "calc": "k6",
+      "round": 1000
+     },
+     {
+      "label": "6% minus a 2% fee",
+      "calc": "k4",
+      "round": 1000
+     }
+    ],
+    "at": 0.4
+   }
+  },
+  {
+   "id": "s20",
+   "section": "story",
+   "narration": "And taxes depend on the account. In Canada, income earned inside a TFSA is generally tax-free, even when you take it out. That's why the account you use matters so much for a plan like this.",
+   "claims": [
+    "c_taxes",
+    "c_tfsa"
+   ],
+   "visual": {
+    "type": "text",
+    "items": [
+     "Outside a registered account: investment income may be taxed",
+     "Inside a TFSA: income is generally tax-free (CRA)"
+    ]
+   },
+   "retention": "taxes"
+  },
+  {
+   "id": "s21",
+   "section": "story",
+   "narration": "One more check before any of this. If you carry high-interest debt, the Financial Consumer Agency of Canada notes you're generally better off paying it down first, because debt usually costs more than investing earns.",
+   "claims": [
+    "c_debt"
+   ],
+   "visual": {
+    "type": "title",
+    "title": "Debt first",
+    "subtitle": "Financial Consumer Agency of Canada"
+   }
+  },
+  {
+   "id": "s22",
+   "section": "story",
+   "chapter": "Recap",
+   "narration": "So, three things to remember. First, growth is slow at the start and fast at the end, so the early years matter most. Second, the final number depends heavily on assumptions you can't control, like returns and inflation. Third, the ones you can control, like fees, the account you use, and when you start, can make a large difference.",
+   "visual": {
+    "type": "text",
+    "items": [
+     "Early years matter most",
+     "Returns and inflation are uncertain",
+     "Fees, account type and start date are in your hands"
+    ]
+   },
+   "retention": "recap"
+  },
+  {
+   "id": "s23",
+   "section": "conclusion",
+   "chapter": "The takeaway",
+   "narration": "So the lesson isn't the big number. It's the shape of the curve. Small, steady and early tends to beat large and late. Every calculation and assumption is in the description, so you can check them, and change them.",
+   "visual": {
+    "type": "chart",
+    "kind": "growth",
+    "calc": "k6",
+    "title": "Small, steady, early",
+    "at": 0.0,
+    "dur": 0.6
+   },
+   "min_seconds": 12
+  }
+ ]
+}

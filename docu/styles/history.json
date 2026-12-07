@@ -1,0 +1,9 @@
+{
+ "_help": "The history look. Colours are #rrggbb. Fonts are files in assets/fonts (variable fonts take a weight).",
+ "bg": "#14110d", "panel": "#221c15", "ink": "#f1e7d3", "muted": "#b8a888", "accent": "#c8963e", "accent2": "#8b2f23",
+ "side_a": "#b8433a", "side_b": "#3f6fa8", "land": "#3a3127", "sea": "#1b2229", "river": "#34505f", "coast": "#6b5a43",
+ "title_font": ["PlayfairDisplay-var.ttf", 800], "body_font": ["Inter-var.ttf", 500], "label_font": ["Inter-var.ttf", 700],
+ "caption_font": ["Montserrat-900.ttf", 0],
+ "photo_grade": {"sepia": 0.35, "desat": 0.45, "contrast": 1.08, "vignette": 0.45, "grain": 0.055},
+ "chart": ["#c8963e", "#8b2f23", "#6f8f6a", "#3f6fa8", "#b8a888"]
+}

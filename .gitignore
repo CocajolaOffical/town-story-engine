@@ -14,3 +14,10 @@ cast_lineup.png
 
 # your own recording notes
 FILMING_NOTES.md
+
+# documentary videos: made while building
+docu/projects/
+docu/cache/
+docu/samples/*/en/
+docu/samples/*/fr/
+docu/samples/*/assets.json

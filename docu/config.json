@@ -1,0 +1,102 @@
+{
+ "_help": "Settings for the documentary system (docu/README.md). Keys never go here: they go in keys.env.",
+ "language": "en",
+ "category": "finance",
+ "format": "standard",
+ "durations": {
+  "short": [
+   30,
+   60
+  ],
+  "standard": [
+   300,
+   600
+  ],
+  "documentary": [
+   600,
+   1200
+  ]
+ },
+ "voice": {
+  "provider": "edge",
+  "speed": 1.0,
+  "edge": {
+   "en": {
+    "history": "en-US-ChristopherNeural",
+    "finance": "en-US-AndrewNeural"
+   },
+   "fr": {
+    "history": "fr-CA-ThierryNeural",
+    "finance": "fr-CA-AntoineNeural"
+   }
+  },
+  "kokoro": {
+   "en": "am_michael",
+   "fr": "ff_siwis"
+  },
+  "elevenlabs": {
+   "en": "pNInz6obpgDQGcFmaJgB",
+   "fr": "pNInz6obpgDQGcFmaJgB"
+  },
+  "words_per_minute": {
+   "en": 150,
+   "fr": 160
+  }
+ },
+ "video": {
+  "fps": 30,
+  "standard_size": [
+   1920,
+   1080
+  ],
+  "short_size": [
+   1080,
+   1920
+  ],
+  "crf": 18,
+  "preset": "medium"
+ },
+ "output_dir": "docu/projects",
+ "style": {
+  "history": "history",
+  "finance": "finance"
+ },
+ "subtitles": {
+  "short": "burned",
+  "standard": "file",
+  "documentary": "file"
+ },
+ "music": {
+  "folder": "docu/music",
+  "mood": {
+   "history": "tense",
+   "finance": "calm"
+  },
+  "volume_db": -24,
+  "duck_db": 10
+ },
+ "loudness": {
+  "lufs": -14.0,
+  "true_peak": -1.5
+ },
+ "images": {
+  "sources": [
+   "commons",
+   "loc"
+  ],
+  "licences_allowed": [
+   "pd",
+   "cc0",
+   "cc-by",
+   "cc-by-sa"
+  ],
+  "min_width": 1200,
+  "user_agent": "DocuPipeline/0.1 (educational documentary tool)"
+ },
+ "checks": {
+  "strict_links": false,
+  "max_retention_gap": 40,
+  "min_retention_gap": 15,
+  "hook_seconds": 10
+ }
+}

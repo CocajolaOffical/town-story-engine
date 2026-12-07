@@ -27,6 +27,7 @@ Most people using this folder are beginners: often young, often new to coding an
 | wants a new character, different clothes, their own avatar | `new-character` |
 | wants a "pin video": 2D comic-book characters with a 3D camera, made with AI models on Kie.ai (paid) | `make-pin-video` |
 | wants that 2D comic look for free | `make-town-video` with `"style": "comic"` (its "Comic style" section) |
+| wants a documentary-style history or Canadian personal finance video (faceless channel: maps, charts, archival photos) | `make-documentary` |
 
 If `settings.json` does not exist yet, the user has not been set up: start with the `setup` skill before anything else.
 
@@ -72,4 +73,5 @@ Full rules: **bounce/STORY_PIPELINE.md**. Read it before staging a video. The ma
 | `examples/demo/` | the smallest complete example (script.txt + plan.json) |
 | `tools/cutout_cast.py`, `blender/cutout_import.py` | free comic style: flat 2D characters in the 3D sets (`"style": "comic"` in plan.json, STORY_PIPELINE 3b); example `examples/comic_demo/` |
 | `pins/`, `pins/README.md` | pin videos (AI pictures + AI video via Kie.ai): `python pins/run.py ...`; example `examples/pin_demo/` |
+| `docu/`, `docu/README.md` | documentary videos (history / finance): `python docu/run.py ...`; samples in `docu/samples/` |
 | `assets/` | characters, set models, sounds, textures, fonts |

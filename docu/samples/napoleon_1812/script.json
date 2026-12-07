@@ -1,0 +1,937 @@
+{
+ "title": "Napoleon's Biggest Mistake Wasn't the Winter: The 1812 Invasion of Russia",
+ "alt_titles": [
+  "Why Napoleon Lost in Russia Before the Snow Fell",
+  "1812: How the Largest Army in Europe Melted Away"
+ ],
+ "category": "history",
+ "format": "standard",
+ "language": "en",
+ "description": "In June 1812 Napoleon led the largest army Europe had ever seen into Russia. Six months later it was gone. The Russian winter usually gets the blame, but the sources show that most of the losses came before the first snowfall. This video follows the campaign step by step and separates what is documented from what historians interpret.",
+ "tags": [
+  "Napoleon",
+  "1812",
+  "French invasion of Russia",
+  "Grande Armée",
+  "Napoleonic Wars",
+  "Borodino",
+  "Berezina",
+  "military history",
+  "Kutuzov",
+  "history documentary",
+  "logistics"
+ ],
+ "pinned_comment": "Numbers for 1812 differ between sources and depend on what is counted (the whole invading force or Napoleon's main army; men who reached the frontier or troops still under arms). Both are given in the video and the description. Which part of the campaign surprised you most?",
+ "thumbnail": {
+  "scene": "s02",
+  "text": "Not the winter",
+  "sub": "Russia, 1812"
+ },
+ "sources": {
+  "britannica": {
+   "url": "https://www.britannica.com/event/French-invasion-of-Russia",
+   "title": "French invasion of Russia",
+   "publisher": "Encyclopaedia Britannica",
+   "type": "reference",
+   "accessed": "2026-12-07"
+  },
+  "nam": {
+   "url": "https://www.nam.ac.uk/explore/emperors-samovars",
+   "title": "The Emperor's samovars",
+   "publisher": "National Army Museum (London)",
+   "type": "museum",
+   "accessed": "2026-12-07"
+  }
+ },
+ "claims": {
+  "c_largest": {
+   "text": "For the campaign of 1812 Napoleon summoned the largest army that Europe had ever seen; of the initial force of more than 400,000, at least two-thirds were Germans, Austrians, Poles or Italians.",
+   "sources": [
+    "britannica"
+   ],
+   "kind": "fact"
+  },
+  "c_cross": {
+   "text": "The main French army began to cross the Neman into Russia on June 24, 1812; the invading force then numbered about 453,000, and about 612,000 entered Russia during the whole campaign.",
+   "sources": [
+    "britannica"
+   ],
+   "kind": "figure"
+  },
+  "c_nam_size": {
+   "text": "The National Army Museum describes the invading army as nearly 500,000 men.",
+   "sources": [
+    "nam"
+   ],
+   "kind": "figure"
+  },
+  "c_30days": {
+   "text": "Napoleon wrongly supposed that the campaign would end within 30 days; his supplies and transport, although unprecedented, were quite insufficient for an advance so far into Russia.",
+   "sources": [
+    "britannica"
+   ],
+   "kind": "interpretation"
+  },
+  "c_retreat": {
+   "text": "The Russian command decided to retreat before Napoleon's greatly superior forces, largely denying him a conclusive battle (a Fabian strategy).",
+   "sources": [
+    "britannica"
+   ],
+   "kind": "fact"
+  },
+  "c_scorched": {
+   "text": "As the Russian army fell back it applied scorched-earth tactics, forcing the French to rely on a supply system incapable of feeding their army.",
+   "sources": [
+    "nam"
+   ],
+   "kind": "fact"
+  },
+  "c_main": {
+   "text": "About 227,000 men were with Napoleon himself on the Neman; the French were 180,000 strong before Smolensk on August 16.",
+   "sources": [
+    "britannica"
+   ],
+   "kind": "figure"
+  },
+  "c_attrition": {
+   "text": "Prolonged and rapid marching and supply problems, not combat, had already taken a heavy toll of Napoleon's strength; forage was lacking for 300,000 horses.",
+   "sources": [
+    "britannica"
+   ],
+   "kind": "fact"
+  },
+  "c_borodino": {
+   "text": "Kutuzov, who replaced Barclay on August 17, fought the inconclusive Battle of Borodino on September 7, 1812.",
+   "sources": [
+    "britannica"
+   ],
+   "kind": "fact"
+  },
+  "c_borodino_cost": {
+   "text": "Borodino was the costliest single day of the Napoleonic Wars, with over 70,000 casualties; it left the French without the decisive victory Napoleon sought.",
+   "sources": [
+    "nam"
+   ],
+   "kind": "figure"
+  },
+  "c_moscow": {
+   "text": "Napoleon entered Moscow with 95,000 men on September 14; that night the city was fired, partly at least by the Russians themselves.",
+   "sources": [
+    "britannica"
+   ],
+   "kind": "fact"
+  },
+  "c_wait": {
+   "text": "The Russians refused to come to terms; after waiting a month Napoleon began his retreat on October 19, 1812, with 110,000 men.",
+   "sources": [
+    "britannica"
+   ],
+   "kind": "fact"
+  },
+  "c_snow": {
+   "text": "By November 12 at Vyazma Napoleon's forces had fallen to 55,000; the first snowstorm only came on November 6, and bitter cold set in in early December, so the large majority of losses occurred before the first snowfall.",
+   "sources": [
+    "britannica"
+   ],
+   "kind": "fact"
+  },
+  "c_berezina": {
+   "text": "Near the Berezina the Grande Armée numbered 8,000 combatants and 40,000 stragglers; two bridges were built at Studyanka on the night of November 25-26 and the army crossed on November 26-27.",
+   "sources": [
+    "britannica"
+   ],
+   "kind": "fact"
+  },
+  "c_leaves": {
+   "text": "On December 5, 1812, Napoleon handed command to Murat and hurried ahead to Paris.",
+   "sources": [
+    "britannica",
+    "nam"
+   ],
+   "kind": "fact"
+  },
+  "c_losses": {
+   "text": "It is estimated that of the 612,000 who entered Russia only 112,000 returned to the frontier: about 100,000 killed in action, 200,000 dead from other causes, 50,000 left sick, 50,000 deserted and 100,000 taken prisoner. Russian casualties are estimated at 200,000 killed, 150,000 wounded and 50,000 dispersed or deserting.",
+   "sources": [
+    "britannica"
+   ],
+   "kind": "figure"
+  },
+  "c_nam_end": {
+   "text": "By mid-December, when the French crossed back over the border, only around 20,000 troops remained of the nearly half a million who had invaded.",
+   "sources": [
+    "nam"
+   ],
+   "kind": "figure"
+  },
+  "c_after": {
+   "text": "The French army could no longer replace trained men and horses on this scale; Prussia changed sides (Tauroggen, December 30, 1812; Treaty of Kalisch, February 28, 1813).",
+   "sources": [
+    "britannica",
+    "nam"
+   ],
+   "kind": "fact"
+  },
+  "c_alexander": {
+   "text": "Tsar Alexander I said that the burning of Moscow had illuminated his soul.",
+   "sources": [
+    "britannica"
+   ],
+   "kind": "fact",
+   "quote": "illuminated his soul"
+  },
+  "c_smolensk": {
+   "text": "At Smolensk (August 16-19) the Russians withdrew after destroying the bridges and firing the town; the French lost nearly 15,000 killed and wounded and the mass of the Russian army escaped.",
+   "sources": [
+    "britannica"
+   ],
+   "kind": "fact"
+  },
+  "c_guard": {
+   "text": "At Borodino, Napoleon's 130,000 troops faced 120,000 Russians; Napoleon refused to commit the 20,000-man Imperial Guard and so forfeited the chance of a decisive rather than a narrow victory (Britannica's Battle of Borodino article).",
+   "sources": [
+    "britannica"
+   ],
+   "kind": "interpretation"
+  },
+  "c_ney": {
+   "text": "Ney, trapped with the rear guard on November 18, escaped with heavy losses only by crossing the unreliable ice of the Dnieper.",
+   "sources": [
+    "britannica"
+   ],
+   "kind": "fact"
+  }
+ },
+ "contested": [
+  {
+   "point": "Size of the army: Britannica gives about 453,000 at the crossing and about 612,000 entering Russia over the whole campaign; the National Army Museum says nearly 500,000.",
+   "sources": [
+    "britannica",
+    "nam"
+   ]
+  },
+  {
+   "point": "Survivors: Britannica estimates 112,000 of 612,000 returned to the frontier (all contingents, including flank armies); the National Army Museum says around 20,000 troops remained by mid-December (troops still with the army). They count different things.",
+   "sources": [
+    "britannica",
+    "nam"
+   ]
+  },
+  {
+   "point": "Calling the 30-day plan Napoleon's main mistake is an interpretation (Britannica says he 'wrongly supposed' it); historians also point to the decision to invade at all and to the month spent waiting in Moscow.",
+   "sources": [
+    "britannica"
+   ]
+  }
+ ],
+ "assumptions": [],
+ "calcs": {},
+ "scenes": [
+  {
+   "id": "s01",
+   "section": "hook",
+   "narration": "In June 1812, Napoleon marched the largest army Europe had ever seen into Russia. Six months later, it had almost ceased to exist.",
+   "claims": [
+    "c_largest",
+    "c_cross"
+   ],
+   "visual": {
+    "type": "map",
+    "bbox": [
+     18,
+     49,
+     42,
+     59
+    ],
+    "zoom_to": [
+     22,
+     52,
+     40,
+     57.5
+    ],
+    "places": [
+     {
+      "name": "Neman crossing",
+      "lonlat": [
+       23.9,
+       54.9
+      ],
+      "at": 0.1,
+      "label_side": "below"
+     },
+     {
+      "name": "Moscow",
+      "lonlat": [
+       37.62,
+       55.75
+      ],
+      "at": 0.45
+     }
+    ],
+    "arrows": [
+     {
+      "path": [
+       [
+        23.9,
+        54.9
+       ],
+       [
+        28.5,
+        55.1
+       ],
+       [
+        32.05,
+        54.78
+       ],
+       [
+        37.4,
+        55.72
+       ]
+      ],
+      "side": "a",
+      "at": 0.15,
+      "dur": 0.45
+     }
+    ],
+    "note": "Modern coastlines and rivers; no borders shown"
+   },
+   "text": {
+    "lines": [
+     "1812"
+    ],
+    "style": "big",
+    "start": 0.3
+   },
+   "sfx": [
+    [
+     "whoosh_0",
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "s02",
+   "section": "context",
+   "retention": "the myth",
+   "narration": "The usual story blames the Russian winter. But by the time the first snowstorm arrived, most of that army was already gone.",
+   "claims": [
+    "c_snow"
+   ],
+   "visual": {
+    "type": "title",
+    "title": "It wasn't (mainly) the winter",
+    "subtitle": "what the sources show"
+   }
+  },
+  {
+   "id": "s03",
+   "section": "context",
+   "chapter": "The largest army in Europe",
+   "narration": "About four hundred and fifty thousand men crossed the river Neman on June twenty-fourth, and around six hundred thousand would enter Russia over the whole campaign. Most of them were not French: at least two thirds of the first wave were Germans, Austrians, Poles and Italians.",
+   "claims": [
+    "c_cross",
+    "c_largest",
+    "c_nam_size"
+   ],
+   "visual": {
+    "type": "stat",
+    "value": "~453,000",
+    "label": "men crossing the Neman, June 24, 1812",
+    "sub": "about 612,000 over the whole campaign (Britannica)"
+   }
+  },
+  {
+   "id": "s04",
+   "section": "context",
+   "retention": "the plan",
+   "narration": "Napoleon expected a short war. According to Britannica, he wrongly supposed the campaign would be over within thirty days. His supply columns were the biggest ever organised, and still nowhere near enough for a march that deep into Russia.",
+   "claims": [
+    "c_30days"
+   ],
+   "visual": {
+    "type": "text",
+    "items": [
+     "The plan: win in about 30 days",
+     "The supplies: huge, but not enough",
+     "The distance: deep into Russia"
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "section": "story",
+   "chapter": "A war without a battle",
+   "narration": "The Russians refused to give him the quick battle he wanted. Their armies fell back, again and again, and destroyed crops and villages as they went, so the invaders could not live off the land.",
+   "claims": [
+    "c_retreat",
+    "c_scorched"
+   ],
+   "visual": {
+    "type": "map",
+    "bbox": [
+     22,
+     52,
+     39,
+     57.5
+    ],
+    "places": [
+     {
+      "name": "Vilnius",
+      "lonlat": [
+       25.28,
+       54.69
+      ],
+      "at": 0.1
+     },
+     {
+      "name": "Vitebsk",
+      "lonlat": [
+       30.2,
+       55.19
+      ],
+      "at": 0.35
+     },
+     {
+      "name": "Smolensk",
+      "lonlat": [
+       32.05,
+       54.78
+      ],
+      "at": 0.6,
+      "label_side": "below"
+     }
+    ],
+    "arrows": [
+     {
+      "path": [
+       [
+        24.0,
+        54.9
+       ],
+       [
+        25.2,
+        54.75
+       ],
+       [
+        28.0,
+        55.0
+       ],
+       [
+        30.1,
+        55.15
+       ],
+       [
+        31.9,
+        54.8
+       ]
+      ],
+      "side": "a",
+      "at": 0.1,
+      "dur": 0.6,
+      "label": "French advance"
+     },
+     {
+      "path": [
+       [
+        27.0,
+        55.6
+       ],
+       [
+        30.0,
+        55.4
+       ],
+       [
+        33.0,
+        55.1
+       ]
+      ],
+      "side": "b",
+      "at": 0.2,
+      "dur": 0.6,
+      "label": "Russian withdrawal"
+     }
+    ],
+    "note": "June-August 1812 (simplified)"
+   }
+  },
+  {
+   "id": "s06",
+   "section": "story",
+   "retention": "the hidden enemy",
+   "narration": "And the army began to shrink without fighting. Britannica is blunt about it: long, fast marches and supply failures, not combat, took the heaviest toll. There was not enough fodder for some three hundred thousand horses, and they died in huge numbers.",
+   "claims": [
+    "c_attrition"
+   ],
+   "visual": {
+    "type": "text",
+    "items": [
+     "Long, fast marches",
+     "Supply wagons left behind",
+     "Not enough fodder for about 300,000 horses"
+    ]
+   }
+  },
+  {
+   "id": "s07",
+   "section": "story",
+   "narration": "Napoleon's own main force went from about two hundred and twenty-seven thousand men at the Neman, to about one hundred and eighty thousand at Smolensk in mid-August, after barely one major fight.",
+   "claims": [
+    "c_main"
+   ],
+   "visual": {
+    "type": "chart",
+    "kind": "bars",
+    "title": "Napoleon's main army (Britannica figures)",
+    "items": [
+     {
+      "label": "Neman, June 24",
+      "value": 227000,
+      "say": "227,000"
+     },
+     {
+      "label": "Smolensk, Aug 16",
+      "value": 180000,
+      "say": "180,000"
+     }
+    ],
+    "at": 0.3
+   }
+  },
+  {
+   "id": "s08",
+   "section": "story",
+   "narration": "At Smolensk, in mid-August, it looked like the battle might finally come. After three days of fighting, the Russians burned the bridges and set the town on fire, and slipped away again. The French had lost nearly fifteen thousand men killed and wounded, and still had no decisive victory.",
+   "claims": [
+    "c_smolensk"
+   ],
+   "visual": {
+    "type": "stat",
+    "value": "~15,000",
+    "label": "French killed and wounded at Smolensk",
+    "sub": "16-19 August 1812, and the Russian army escaped"
+   },
+   "retention": "a missed chance"
+  },
+  {
+   "id": "s09",
+   "section": "story",
+   "chapter": "Borodino and Moscow",
+   "narration": "The new Russian commander, Mikhail Kutuzov, finally stood and fought at Borodino, on September seventh. The National Army Museum calls it the costliest single day of the Napoleonic Wars, with more than seventy thousand casualties. It was not the decisive victory Napoleon needed.",
+   "claims": [
+    "c_borodino",
+    "c_borodino_cost"
+   ],
+   "visual": {
+    "type": "map",
+    "bbox": [
+     33.5,
+     54.6,
+     38.6,
+     56.3
+    ],
+    "places": [
+     {
+      "name": "Borodino",
+      "lonlat": [
+       35.82,
+       55.52
+      ],
+      "at": 0.1,
+      "kind": "battle"
+     },
+     {
+      "name": "Moscow",
+      "lonlat": [
+       37.62,
+       55.75
+      ],
+      "at": 0.7
+     }
+    ],
+    "note": "7 September 1812"
+   },
+   "text": {
+    "lines": [
+     "Borodino",
+     "7 September 1812"
+    ],
+    "style": "lower_third"
+   }
+  },
+  {
+   "id": "s10",
+   "section": "story",
+   "retention": "a controversial choice",
+   "narration": "About one hundred and thirty thousand French and allied troops faced around one hundred and twenty thousand Russians. Napoleon refused to send in his twenty-thousand-man Imperial Guard. Britannica's judgement is that he gave up the chance of a decisive win, and settled for a narrow one. That's an interpretation, and historians still argue about it.",
+   "claims": [
+    "c_guard"
+   ],
+   "visual": {
+    "type": "chart",
+    "kind": "bars",
+    "title": "Borodino, 7 September 1812 (Britannica figures)",
+    "items": [
+     {
+      "label": "Napoleon's army",
+      "value": 130000,
+      "say": "130,000"
+     },
+     {
+      "label": "Russian army",
+      "value": 120000,
+      "say": "120,000"
+     },
+     {
+      "label": "Imperial Guard, kept in reserve",
+      "value": 20000,
+      "say": "20,000"
+     }
+    ],
+    "at": 0.2
+   },
+   "min_seconds": 14
+  },
+  {
+   "id": "s11",
+   "section": "story",
+   "retention": "an empty prize",
+   "narration": "A week later, he entered Moscow with about ninety-five thousand men. That night, the city began to burn, set alight at least partly by the Russians themselves.",
+   "claims": [
+    "c_moscow"
+   ],
+   "visual": {
+    "type": "stat",
+    "value": "95,000",
+    "label": "men with Napoleon in Moscow",
+    "sub": "14 September 1812"
+   },
+   "transition": "dip"
+  },
+  {
+   "id": "s12",
+   "section": "story",
+   "narration": "Napoleon waited for the Tsar to ask for peace. Alexander did not. Britannica reports that he said the burning of Moscow had illuminated his soul. After a month, on October nineteenth, the French began to leave.",
+   "claims": [
+    "c_wait",
+    "c_alexander"
+   ],
+   "visual": {
+    "type": "quote",
+    "claim": "c_alexander",
+    "by": "Tsar Alexander I, as reported by Britannica"
+   }
+  },
+  {
+   "id": "s13",
+   "section": "story",
+   "chapter": "The retreat",
+   "narration": "Blocked at Maloyaroslavets, the army had to go back along the same road it had stripped bare on the way in. By November twelfth, at Vyazma, it was down to about fifty-five thousand men.",
+   "claims": [
+    "c_snow",
+    "c_wait"
+   ],
+   "visual": {
+    "type": "map",
+    "bbox": [
+     26,
+     53,
+     39,
+     57
+    ],
+    "places": [
+     {
+      "name": "Moscow",
+      "lonlat": [
+       37.62,
+       55.75
+      ],
+      "at": 0.0
+     },
+     {
+      "name": "Maloyaroslavets",
+      "lonlat": [
+       36.47,
+       55.01
+      ],
+      "at": 0.15,
+      "label_side": "below"
+     },
+     {
+      "name": "Vyazma",
+      "lonlat": [
+       34.3,
+       55.21
+      ],
+      "at": 0.6
+     },
+     {
+      "name": "Smolensk",
+      "lonlat": [
+       32.05,
+       54.78
+      ],
+      "at": 0.75,
+      "label_side": "below"
+     }
+    ],
+    "arrows": [
+     {
+      "path": [
+       [
+        37.5,
+        55.7
+       ],
+       [
+        36.6,
+        55.1
+       ],
+       [
+        35.6,
+        55.3
+       ],
+       [
+        34.3,
+        55.21
+       ],
+       [
+        32.2,
+        54.8
+       ]
+      ],
+      "side": "a",
+      "at": 0.1,
+      "dur": 0.7,
+      "label": "French retreat"
+     }
+    ],
+    "note": "October-November 1812 (simplified)"
+   }
+  },
+  {
+   "id": "s14",
+   "section": "story",
+   "retention": "the turning fact",
+   "narration": "Here is the key detail. The first snowstorm only hit the army on November sixth, and the bitter cold came in early December. So, as Britannica concludes, the large majority of Napoleon's losses happened before the first snowfall.",
+   "claims": [
+    "c_snow"
+   ],
+   "visual": {
+    "type": "timeline",
+    "events": [
+     {
+      "date": "Jun 24",
+      "label": "Crossing the Neman",
+      "at": 0.05
+     },
+     {
+      "date": "Sep 14",
+      "label": "Moscow, 95,000 men",
+      "at": 0.2
+     },
+     {
+      "date": "Oct 19",
+      "label": "Retreat begins, 110,000",
+      "at": 0.35
+     },
+     {
+      "date": "Nov 6",
+      "label": "First snowstorm",
+      "at": 0.5
+     },
+     {
+      "date": "Nov 12",
+      "label": "Vyazma, 55,000",
+      "at": 0.62
+     },
+     {
+      "date": "Early Dec",
+      "label": "Bitter cold sets in",
+      "at": 0.78
+     }
+    ]
+   },
+   "min_seconds": 14
+  },
+  {
+   "id": "s15",
+   "section": "story",
+   "narration": "The rear guard under Marshal Ney was cut off near Krasnoe. It escaped only by crossing the unreliable ice of the Dnieper, with heavy losses.",
+   "claims": [
+    "c_ney"
+   ],
+   "visual": {
+    "type": "map",
+    "bbox": [
+     29,
+     53.6,
+     34,
+     55.8
+    ],
+    "places": [
+     {
+      "name": "Smolensk",
+      "lonlat": [
+       32.05,
+       54.78
+      ],
+      "at": 0.0
+     },
+     {
+      "name": "Krasnoe",
+      "lonlat": [
+       31.43,
+       54.56
+      ],
+      "at": 0.2,
+      "kind": "battle",
+      "label_side": "below"
+     }
+    ],
+    "note": "18 November 1812 (simplified)"
+   },
+   "retention": "a narrow escape"
+  },
+  {
+   "id": "s16",
+   "section": "story",
+   "narration": "At the Berezina river, Napoleon had perhaps eight thousand men still fit to fight, and some forty thousand stragglers. Engineers built two bridges in the night, and the remnants of the army crossed under Russian attack.",
+   "claims": [
+    "c_berezina"
+   ],
+   "visual": {
+    "type": "map",
+    "bbox": [
+     25.5,
+     52.8,
+     31,
+     55.6
+    ],
+    "places": [
+     {
+      "name": "Studyanka (Berezina)",
+      "lonlat": [
+       28.39,
+       54.36
+      ],
+      "at": 0.2,
+      "kind": "battle"
+     },
+     {
+      "name": "Vilnius",
+      "lonlat": [
+       25.28,
+       54.69
+      ],
+      "at": 0.6
+     }
+    ],
+    "note": "26-28 November 1812"
+   },
+   "text": {
+    "lines": [
+     "The Berezina",
+     "26-28 November 1812"
+    ],
+    "style": "lower_third"
+   }
+  },
+  {
+   "id": "s17",
+   "section": "story",
+   "narration": "On December fifth, Napoleon left the army and hurried back to Paris.",
+   "claims": [
+    "c_leaves"
+   ],
+   "visual": {
+    "type": "title",
+    "title": "5 December 1812",
+    "subtitle": "Napoleon leaves for Paris"
+   }
+  },
+  {
+   "id": "s18",
+   "section": "story",
+   "chapter": "The cost",
+   "narration": "How many were lost depends on who is counting. Britannica estimates that of about six hundred and twelve thousand men who entered Russia, only one hundred and twelve thousand made it back to the frontier. The National Army Museum puts the troops still under arms by mid-December at around twenty thousand. Russian losses were also enormous: around two hundred thousand killed, by Britannica's estimate.",
+   "claims": [
+    "c_losses",
+    "c_nam_end"
+   ],
+   "visual": {
+    "type": "chart",
+    "kind": "donut",
+    "title": "612,000 entered Russia (Britannica estimate)",
+    "parts": [
+     {
+      "label": "Returned to the frontier",
+      "value": 112000,
+      "say": "112,000"
+     },
+     {
+      "label": "Killed in action",
+      "value": 100000,
+      "say": "100,000"
+     },
+     {
+      "label": "Died of other causes",
+      "value": 200000,
+      "say": "200,000"
+     },
+     {
+      "label": "Left sick",
+      "value": 50000,
+      "say": "50,000"
+     },
+     {
+      "label": "Deserted",
+      "value": 50000,
+      "say": "50,000"
+     },
+     {
+      "label": "Taken prisoner",
+      "value": 100000,
+      "say": "100,000"
+     }
+    ]
+   },
+   "min_seconds": 16,
+   "retention": "the toll"
+  },
+  {
+   "id": "s19",
+   "section": "story",
+   "narration": "The trained soldiers and the cavalry horses lost in Russia could not be replaced. Within weeks, Prussia began to change sides, and a new coalition formed against Napoleon.",
+   "claims": [
+    "c_after"
+   ],
+   "visual": {
+    "type": "text",
+    "items": [
+     "Trained men and horses: not replaceable",
+     "December 30, 1812: Prussian troops sign a neutrality convention",
+     "February 28, 1813: Prussia joins the Allies"
+    ]
+   }
+  },
+  {
+   "id": "s20",
+   "section": "conclusion",
+   "chapter": "The real mistake",
+   "narration": "So what was the mistake? That part is interpretation. One strong reading of the evidence is that Napoleon planned for a short war and a decisive battle, and the Russians gave him neither. The winter finished the army. The plan had already doomed it.",
+   "claims": [
+    "c_30days",
+    "c_retreat",
+    "c_snow"
+   ],
+   "visual": {
+    "type": "text",
+    "items": [
+     "Documented: most losses came before the snow",
+     "Interpretation: the plan for a short war was the fatal error"
+    ]
+   },
+   "min_seconds": 12,
+   "retention": "the verdict"
+  }
+ ]
+}
