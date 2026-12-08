@@ -1,0 +1,59 @@
+# BLOCKY DOCS ENGINE: general settings (hardware profiles are separate: mac_apple_silicon.yaml, linux_cpu.yaml).
+# Keys never go in this file: they come from environment variables or keys.env (ELEVENLABS_API_KEY).
+
+language: en
+fps: 24
+aspect: "16:9"
+
+durations:              # seconds: allowed range per format
+  proof: [50, 75]
+  standard: [480, 720]
+  documentary: [600, 1200]
+
+writing:
+  words_per_minute: 150   # used to estimate scene length before the voice exists
+  max_words_per_scene: 45
+  hook_max_seconds: 12
+  sections: [hook, context, investigation, climax, ending]
+  banned_openings: ["welcome back", "hey guys", "in this video"]
+
+voice:
+  provider: edge          # edge (free, online, exact word times) | kokoro (free, offline) | macos_say (free, offline, Mac)
+                          # | elevenlabs (paid: ELEVENLABS_API_KEY; see README for the cost)
+  fallbacks: [edge, kokoro, macos_say]
+  speed: 1.0
+  edge: {en: en-US-ChristopherNeural, fr: fr-CA-ThierryNeural}
+  kokoro: {en: am_michael, fr: ff_siwis}
+  macos_say: {en: Daniel, fr: Thomas}
+  elevenlabs: {en: pNInz6obpgDQGcFmaJgB, fr: pNInz6obpgDQGcFmaJgB, monthly_character_limit: 10000}
+  lead_in: 0.2            # silence before each scene's narration (s)
+  tail: 0.35              # after it
+
+music:
+  folder: blocky_docs/assets/audio/music   # your own royalty-free tracks in <folder>/<mood>/
+  mood: tense
+  volume_db: -21          # music level under the voice
+  duck_db: 8              # extra dip while the narrator speaks
+  sfx_db: -10
+
+loudness: {lufs: -14, true_peak: -1.5}
+
+subtitles:
+  burn: false             # long videos: separate .srt (YouTube captions); true burns them into the picture
+  max_chars_per_line: 42
+  max_lines: 2
+
+transitions:
+  default: crossfade
+  seconds: 0.5
+
+grade:                    # light film look applied at assembly
+  vignette: 0.25
+  contrast: 1.04
+  saturation: 1.06
+
+qc:
+  duration_tolerance: 0.15     # +-15 % of the target length
+  max_black_seconds: 0.6
+  max_frozen_seconds: 4.0
+  narration_over_music_db: 10  # the voice must be at least this much louder than the music bed

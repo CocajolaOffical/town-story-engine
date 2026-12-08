@@ -1,0 +1,104 @@
+{
+ "id": "forest_road",
+ "builder": "forest_road",
+ "description": "Mixed forest in Germania with a muddy road; variants add rain, a hill with an earth rampart and wattle fence, a bog, and the aftermath.",
+ "params": {
+  "seed": 4,
+  "x_range": [
+   -45,
+   45
+  ],
+  "y_range": [
+   -70,
+   70
+  ],
+  "road_amp": 3.0,
+  "road_wave": 25.0,
+  "palette": "autumn",
+  "tree_spacing": 4.2
+ },
+ "default_variant": "golden",
+ "lighting": "golden_fog",
+ "variants": {
+  "golden": {
+   "lighting": "golden_fog"
+  },
+  "rain": {
+   "lighting": "overcast_rain",
+   "effects": [
+    "rain"
+   ],
+   "params": {
+    "hill": 5.0,
+    "rampart_offset": 11.0,
+    "rampart_len": 44,
+    "bog": true
+   }
+  },
+  "storm": {
+   "lighting": "storm_dark",
+   "effects": [
+    "rain"
+   ],
+   "params": {
+    "hill": 5.0,
+    "rampart_offset": 11.0,
+    "rampart_len": 44,
+    "bog": true
+   }
+  },
+  "aftermath": {
+   "lighting": "storm_dark",
+   "effects": [
+    "rain"
+   ],
+   "params": {
+    "hill": 5.0,
+    "rampart_offset": 11.0,
+    "rampart_len": 44,
+    "bog": true
+   }
+  }
+ },
+ "anchors": {
+  "road_south": [
+   -3.0,
+   -40
+  ],
+  "road_center": [
+   0,
+   0
+  ],
+  "road_north": [
+   3.0,
+   40
+  ],
+  "rampart": [
+   11.5,
+   0
+  ],
+  "behind_rampart": [
+   13.5,
+   0
+  ],
+  "hill_top": [
+   18,
+   0
+  ],
+  "bog_edge": [
+   -8,
+   0
+  ],
+  "view_from": [
+   1.0,
+   -32,
+   2.4
+  ],
+  "view_target": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "version": 1
+}

@@ -21,3 +21,8 @@ docu/cache/
 docu/samples/*/en/
 docu/samples/*/fr/
 docu/samples/*/assets.json
+
+# blocky docs: everything made by runs
+blocky_docs/output/
+__pycache__/
+blocky_docs/samples/*/research/

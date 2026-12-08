@@ -1,0 +1,23 @@
+{
+ "id": "augustus",
+ "name": "Augustus",
+ "role": "Roman emperor",
+ "skin": "#dcae8a",
+ "hair": "#8a6a48",
+ "hair_style": "short",
+ "beard": "short",
+ "beard_color": "#7a5a3a",
+ "toga": true,
+ "toga_color": "#ebe5d6",
+ "toga_band": "#5b2a6e",
+ "tunic": "#ebe5d6",
+ "wreath": true,
+ "wreath_color": "#5f7a2e",
+ "shield": "none",
+ "weapon": "none",
+ "legs": "bare",
+ "shoes": "#6a4a2a",
+ "belt": null,
+ "note": "Beard and long hair: Suetonius (via Britannica) says he went months without cutting his beard or hair in mourning.",
+ "version": 1
+}

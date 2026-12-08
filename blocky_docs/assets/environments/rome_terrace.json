@@ -1,0 +1,38 @@
+{
+ "id": "rome_terrace",
+ "builder": "rome_terrace",
+ "description": "A palace terrace in Rome at night: marble floor and columns, braziers, red hangings, the city below.",
+ "params": {
+  "seed": 11
+ },
+ "default_variant": "night",
+ "lighting": "night_torch",
+ "variants": {
+  "night": {
+   "lighting": "night_torch"
+  }
+ },
+ "anchors": {
+  "augustus": [
+   0,
+   6,
+   0
+  ],
+  "terrace_front": [
+   0,
+   -6,
+   0
+  ],
+  "view_from": [
+   0,
+   -12,
+   2.2
+  ],
+  "view_target": [
+   0,
+   6,
+   1.5
+  ]
+ },
+ "version": 1
+}

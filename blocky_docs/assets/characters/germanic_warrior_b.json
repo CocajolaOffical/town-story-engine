@@ -1,0 +1,22 @@
+{
+ "id": "germanic_warrior_b",
+ "name": "Germanic warrior (Suebian knot)",
+ "role": "tribesman of the revolt (generic)",
+ "skin": "#cf9f78",
+ "hair": "#3e2a18",
+ "hair_style": "topknot",
+ "beard": "short",
+ "tunic": "#6a7a4a",
+ "tunic_pattern": "stripes",
+ "pattern_color": "#c8b88a",
+ "shield": "round",
+ "shield_color": "#4a5a72",
+ "weapon": "framea",
+ "legs": "trousers",
+ "trouser_color": "#4a4036",
+ "shoes": "#2e2218",
+ "belt": "#3a2414",
+ "bracers": "#5a3a22",
+ "sleeves": "long",
+ "version": 1
+}

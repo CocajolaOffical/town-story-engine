@@ -1,0 +1,79 @@
+{
+ "id": "map_table",
+ "builder": "map_table",
+ "description": "Schematic relief map (not to scale): Roman side west of the Rhine, Germania to the east, the North Sea, Rhine/Weser/Elbe, the battle site.",
+ "params": {
+  "labels": [
+   {
+    "text": "RHINE",
+    "x": 7,
+    "y": 17
+   },
+   {
+    "text": "WESER",
+    "x": 34,
+    "y": 9
+   },
+   {
+    "text": "ELBE",
+    "x": 53,
+    "y": 19
+   },
+   {
+    "text": "ROMAN GAUL",
+    "x": 4,
+    "y": 5,
+    "size": 0.8
+   },
+   {
+    "text": "GERMANIA",
+    "x": 40,
+    "y": 27
+   },
+   {
+    "text": "TEUTOBURG  AD 9",
+    "x": 20,
+    "y": 24.5,
+    "size": 0.6,
+    "color": "#ff6a5a"
+   },
+   {
+    "text": "NORTH SEA",
+    "x": 22,
+    "y": 37.5,
+    "size": 0.7,
+    "color": "#cfe4f0"
+   }
+  ]
+ },
+ "default_variant": "studio",
+ "lighting": "map_studio",
+ "variants": {
+  "studio": {
+   "lighting": "map_studio"
+  }
+ },
+ "anchors": {
+  "center": [
+   0,
+   0,
+   0
+  ],
+  "battle": [
+   0.5,
+   0.25,
+   0.5
+  ],
+  "view_from": [
+   0,
+   -11,
+   9
+  ],
+  "view_target": [
+   0,
+   0,
+   0
+  ]
+ },
+ "version": 1
+}
