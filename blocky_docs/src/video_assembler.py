@@ -134,7 +134,7 @@ def assemble(scenes, tl, clips, qs, dirs, cfg, quality, log=None):
     n = len(scenes)
     fl = []
     for i in range(n):
-        fl.append("[%d:v]settb=AVTB,fps=%d,format=yuv420p[c%d]" % (i, fps, i))
+        fl.append("[%d:v]fps=%d,settb=AVTB,format=yuv420p[c%d]" % (i, fps, i))
     cur, length = "[c0]", scenes[0]["frames"] / fps
     for i in range(1, n):
         prev = scenes[i - 1]

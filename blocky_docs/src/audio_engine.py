@@ -258,6 +258,10 @@ def sfx_clip(name, seconds_left, loop, seed):
     if name.startswith("@"):
         return synth(name, max(0.1, seconds_left), seed)
     p = os.path.join(SFX_DIR, name + ".wav")
+    if not os.path.exists(p):           # numbered takes (step_grass_0.wav, _1, ...): pick one by seed
+        takes = sorted(f for f in os.listdir(SFX_DIR) if re.fullmatch(re.escape(name) + r"_\d+\.wav", f))
+        if takes:
+            p = os.path.join(SFX_DIR, takes[int(seed) % len(takes)])
     if not os.path.exists(p):
         have = sorted({re.sub(r"_\d+$", "", f[:-4]) for f in os.listdir(SFX_DIR) if f.endswith(".wav")})
         raise Stop("no sound called %r in assets/sfx (have: %s)" % (name, ", ".join(have)))
