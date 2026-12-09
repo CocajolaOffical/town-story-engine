@@ -1,0 +1,442 @@
+{
+ "title": "Stalingrad in 50 Seconds: The Battle That Turned the War in the East",
+ "alt_titles": [
+  "How a German Army Was Trapped at Stalingrad",
+  "Stalingrad: Six Months That Changed WWII"
+ ],
+ "category": "history",
+ "format": "short",
+ "language": "en",
+ "description": "From the German summer offensive of 1942 to the surrender of February 1943: how the Battle of Stalingrad unfolded, in under a minute. Casualty figures differ between sources; both estimates are shown.",
+ "tags": [
+  "Stalingrad",
+  "Battle of Stalingrad",
+  "WW2",
+  "World War II",
+  "Eastern Front",
+  "military history",
+  "Operation Uranus",
+  "history shorts"
+ ],
+ "pinned_comment": "Casualty estimates for Stalingrad vary a lot between sources (the IWM gives 500,000 German losses; Britannica gives more than 800,000 Axis casualties). Sources are in the description.",
+ "thumbnail": {
+  "scene": "s04",
+  "text": "200 days of hell",
+  "sub": "Stalingrad, 1942-43"
+ },
+ "sources": {
+  "britannica": {
+   "url": "https://www.britannica.com/event/Battle-of-Stalingrad",
+   "title": "Battle of Stalingrad",
+   "publisher": "Encyclopaedia Britannica",
+   "type": "reference",
+   "accessed": "2026-12-06"
+  },
+  "iwm": {
+   "url": "https://www.iwm.org.uk/history/second-world-war/eastern-front/what-you-need-to-know-about-the-battle-of-stalingrad",
+   "title": "What You Need To Know About The Battle Of Stalingrad",
+   "publisher": "Imperial War Museums",
+   "type": "museum",
+   "accessed": "2026-12-06"
+  }
+ },
+ "claims": {
+  "c_dates": {
+   "text": "The battle lasted from 17 July 1942 to 2 February 1943 (about 200 days).",
+   "sources": [
+    "britannica",
+    "iwm"
+   ],
+   "kind": "fact"
+  },
+  "c_destroyed": {
+   "text": "The German Sixth Army was surrounded and destroyed; its remnants surrendered.",
+   "sources": [
+    "britannica",
+    "iwm"
+   ],
+   "kind": "fact"
+  },
+  "c_offensive": {
+   "text": "In summer 1942 Hitler launched an offensive into southern Russia aiming at the Caucasus oilfields; the Sixth Army was ordered to take Stalingrad, a city on the Volga named after Stalin.",
+   "sources": [
+    "iwm",
+    "britannica"
+   ],
+   "kind": "fact"
+  },
+  "c_order": {
+   "text": "On 28 July 1942 Stalin issued Order No. 227, decreeing that the defenders would take 'Not One Step Back'.",
+   "sources": [
+    "britannica"
+   ],
+   "kind": "fact",
+   "quote": "Not One Step Back"
+  },
+  "c_ruins": {
+   "text": "Luftwaffe bombing and street fighting turned the city to rubble; by mid-September the Soviets held only a narrow strip along the Volga.",
+   "sources": [
+    "britannica",
+    "iwm"
+   ],
+   "kind": "fact"
+  },
+  "c_uranus": {
+   "text": "Operation Uranus began on 19 November 1942, hit the weak Axis flanks north and south of the city, and closed the encirclement at Kalach on 23 November.",
+   "sources": [
+    "britannica"
+   ],
+   "kind": "fact"
+  },
+  "c_surrender": {
+   "text": "Hitler forbade a breakout; Paulus surrendered on 31 January and the last of about 91,000 men surrendered on 2 February 1943.",
+   "sources": [
+    "britannica",
+    "iwm"
+   ],
+   "kind": "fact"
+  },
+  "c_turning": {
+   "text": "Most historians regard Stalingrad as the turning of the tide in favour of the Allies.",
+   "sources": [
+    "britannica"
+   ],
+   "kind": "interpretation"
+  },
+  "c_losses": {
+   "text": "Loss estimates vary: IWM gives 500,000 German losses; Britannica gives more than 800,000 Axis casualties and about 1.1 million Soviet casualties (official Russian military historians).",
+   "sources": [
+    "iwm",
+    "britannica"
+   ],
+   "kind": "figure"
+  }
+ },
+ "contested": [
+  {
+   "point": "Axis losses: the Imperial War Museums give 500,000 German losses (including 91,000 prisoners); Britannica gives more than 800,000 Axis dead, wounded, missing or captured (Germans, Romanians, Italians and Hungarians).",
+   "sources": [
+    "iwm",
+    "britannica"
+   ]
+  },
+  {
+   "point": "Start date: Britannica dates the battle from 17 July 1942; its summary box gives 22 August 1942 (the assault on the city itself).",
+   "sources": [
+    "britannica"
+   ]
+  }
+ ],
+ "assumptions": [],
+ "calcs": {},
+ "scenes": [
+  {
+   "id": "s01",
+   "section": "hook",
+   "narration": "About two hundred days of fighting. One German army, destroyed. This is Stalingrad.",
+   "claims": [
+    "c_dates",
+    "c_destroyed"
+   ],
+   "visual": {
+    "type": "map",
+    "bbox": [
+     28,
+     42,
+     52,
+     56
+    ],
+    "zoom_to": [
+     40.5,
+     46.5,
+     48.5,
+     51
+    ],
+    "places": [
+     {
+      "name": "Stalingrad",
+      "lonlat": [
+       44.52,
+       48.71
+      ],
+      "at": "w9",
+      "kind": "battle"
+     }
+    ],
+    "note": "Modern coastlines and rivers; no borders shown"
+   },
+   "text": {
+    "lines": [
+     "1942-1943"
+    ],
+    "style": "big",
+    "start": 0.4
+   },
+   "sfx": [
+    [
+     "whoosh_0",
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "s02",
+   "section": "context",
+   "narration": "In summer 1942, Hitler's armies drove into southern Russia, toward the Caucasus oil and the city on the Volga named after Stalin.",
+   "claims": [
+    "c_offensive"
+   ],
+   "visual": {
+    "type": "map",
+    "bbox": [
+     33,
+     40,
+     50,
+     52
+    ],
+    "places": [
+     {
+      "name": "Stalingrad",
+      "lonlat": [
+       44.52,
+       48.71
+      ],
+      "at": 0.6
+     },
+     {
+      "name": "Caucasus oil",
+      "lonlat": [
+       40.1,
+       44.6
+      ],
+      "at": 0.45,
+      "label_side": "below"
+     }
+    ],
+    "arrows": [
+     {
+      "path": [
+       [
+        36.3,
+        50.0
+       ],
+       [
+        39.5,
+        49.6
+       ],
+       [
+        42.5,
+        49.0
+       ],
+       [
+        44.1,
+        48.75
+       ]
+      ],
+      "side": "a",
+      "at": 0.15,
+      "dur": 0.4,
+      "label": "German advance"
+     },
+     {
+      "path": [
+       [
+        38.5,
+        48.5
+       ],
+       [
+        39.6,
+        47.0
+       ],
+       [
+        40.1,
+        45.2
+       ]
+      ],
+      "side": "a",
+      "at": 0.3,
+      "dur": 0.35
+     }
+    ],
+    "note": "Simplified; modern coastlines and rivers, no borders shown"
+   }
+  },
+  {
+   "id": "s03",
+   "section": "story",
+   "retention": "a famous order",
+   "narration": "Stalin's answer, Order 227: Not one step back.",
+   "claims": [
+    "c_order"
+   ],
+   "visual": {
+    "type": "quote",
+    "claim": "c_order",
+    "by": "Stalin's Order No. 227, 28 July 1942",
+    "background": "commons:File:RIAN archive 819 Stalingrad's defense.jpg"
+   },
+   "transition": "dip",
+   "sfx": [
+    [
+     "hit_soft_0",
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "s04",
+   "section": "story",
+   "narration": "Bombing and months of street fighting turned the city to rubble. By mid-September, the defenders held only a thin strip along the river.",
+   "claims": [
+    "c_ruins"
+   ],
+   "visual": {
+    "type": "photo",
+    "asset": "commons:File:RIAN archive 602161 Center of Stalingrad after liberation.jpg",
+    "move": "push",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "caption": "Central Stalingrad, February 1943 (G. Zelma / RIA Novosti)",
+    "fit": "cover"
+   }
+  },
+  {
+   "id": "s05",
+   "section": "story",
+   "retention": "the turn",
+   "narration": "Then, on November 19, the Red Army struck the weak flanks, north and south. In four days, the trap closed.",
+   "claims": [
+    "c_uranus"
+   ],
+   "visual": {
+    "type": "map",
+    "bbox": [
+     41,
+     46.2,
+     46.5,
+     50.2
+    ],
+    "places": [
+     {
+      "name": "Stalingrad",
+      "lonlat": [
+       44.52,
+       48.71
+      ],
+      "at": 0.0,
+      "kind": "battle"
+     },
+     {
+      "name": "Kalach",
+      "lonlat": [
+       43.53,
+       48.69
+      ],
+      "at": 0.82,
+      "label_side": "left"
+     }
+    ],
+    "arrows": [
+     {
+      "path": [
+       [
+        42.7,
+        49.6
+       ],
+       [
+        43.2,
+        49.2
+       ],
+       [
+        43.5,
+        48.78
+       ]
+      ],
+      "side": "b",
+      "at": "w8",
+      "dur": 0.3,
+      "label": "Soviet attack"
+     },
+     {
+      "path": [
+       [
+        44.9,
+        48.0
+       ],
+       [
+        44.2,
+        48.25
+       ],
+       [
+        43.6,
+        48.62
+       ]
+      ],
+      "side": "b",
+      "at": "w11",
+      "dur": 0.3
+     }
+    ],
+    "note": "Operation Uranus, 19-23 Nov 1942 (simplified)"
+   },
+   "text": {
+    "lines": [
+     "Operation Uranus",
+     "19-23 November 1942"
+    ],
+    "style": "lower_third"
+   },
+   "sfx": [
+    [
+     "whoosh_1",
+     0.2
+    ]
+   ]
+  },
+  {
+   "id": "s06",
+   "section": "story",
+   "narration": "Hitler forbade a breakout. On February 2, 1943, the last of about ninety-one thousand starving men surrendered.",
+   "claims": [
+    "c_surrender"
+   ],
+   "visual": {
+    "type": "photo",
+    "asset": "commons:File:Колонна немецких военнопленных идет по улице Сталинграда.jpg",
+    "move": "left",
+    "caption": "German prisoners in Stalingrad, 1943",
+    "fit": "cover",
+    "focus": [
+     0.5,
+     0.55
+    ]
+   },
+   "text": {
+    "lines": [
+     "91,000 prisoners"
+    ],
+    "style": "big",
+    "start": 2.2
+   }
+  },
+  {
+   "id": "s07",
+   "section": "conclusion",
+   "narration": "Most historians see it as the turning point in the East. The death toll is still debated, and staggering on every count.",
+   "claims": [
+    "c_turning",
+    "c_losses"
+   ],
+   "visual": {
+    "type": "text",
+    "items": [
+     "Axis losses: 500,000 to more than 800,000 (sources differ)",
+     "Soviet losses: about 1.1 million (official Russian estimate)"
+    ]
+   },
+   "min_seconds": 6.5
+  }
+ ]
+}

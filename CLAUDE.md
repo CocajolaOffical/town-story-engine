@@ -25,6 +25,10 @@ Most people using this folder are beginners: often young, often new to coding an
 | wants a video, has an idea or a script, says "make a video" | `make-town-video` |
 | wants ideas, a script, a hook or a title | `town-story-scripts` |
 | wants a new character, different clothes, their own avatar | `new-character` |
+| wants a "pin video": 2D comic-book characters with a 3D camera, made with AI models on Kie.ai (paid) | `make-pin-video` |
+| wants that 2D comic look for free | `make-town-video` with `"style": "comic"` (its "Comic style" section) |
+| wants a documentary-style history or Canadian personal finance video (faceless channel: maps, charts, archival photos) | `make-documentary` |
+| wants a blocky / voxel 3D animated documentary (animated characters, sets, camera moves) | read `blocky_docs/README.md`, then `python blocky_docs/src/main.py ...` |
 
 If `settings.json` does not exist yet, the user has not been set up: start with the `setup` skill before anything else.
 
@@ -33,6 +37,7 @@ If `settings.json` does not exist yet, the user has not been set up: start with 
 ```
 python setup_check.py [--fix]                        is everything installed? (--fix installs what's missing)
 python make_video.py demo                            the built-in test video
+python make_video.py demo --comic                    the same in the free comic style (flat 2D characters)
 python make_video.py cast                            who can be in a video (picture: assets/cast_lineup.jpg)
 python make_video.py new <name> --text "script..."   start a video
 python make_video.py voice <name> --target <sec>     narration (free voice by default) + word timings
@@ -67,4 +72,8 @@ Full rules: **bounce/STORY_PIPELINE.md**. Read it before staging a video. The ma
 | `bounce/tools/plan_story.py` | plan.json format (docstring) -> animated segments |
 | `bounce/render/`, `bounce/render/setlib/` | sets (built-in and saved) |
 | `examples/demo/` | the smallest complete example (script.txt + plan.json) |
+| `tools/cutout_cast.py`, `blender/cutout_import.py` | free comic style: flat 2D characters in the 3D sets (`"style": "comic"` in plan.json, STORY_PIPELINE 3b); example `examples/comic_demo/` |
+| `pins/`, `pins/README.md` | pin videos (AI pictures + AI video via Kie.ai): `python pins/run.py ...`; example `examples/pin_demo/` |
+| `docu/`, `docu/README.md` | documentary videos (history / finance): `python docu/run.py ...`; samples in `docu/samples/` |
+| `blocky_docs/`, `blocky_docs/README.md` | blocky 3D animated documentaries (voxel characters and sets in Blender): `python blocky_docs/src/main.py ...`; sample `blocky_docs/samples/teutoburg_ad9/` |
 | `assets/` | characters, set models, sounds, textures, fonts |

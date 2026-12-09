@@ -54,6 +54,11 @@ frames = data["frames"]
 JOINT_ORDER = data.get("joint_order", {})
 SET_NAME = data.get("set", "baseplate")
 LOOK = bsets.look_for(SET_NAME, opt("--look", None) or data.get("look"))
+CHARS = data.get("chars", "roblox")    # "cutout" = flat 2D comic puppets (tools/cutout_cast.py), comic look on top
+if CHARS == "cutout":
+    import cutout_import  # noqa: E402  (blender/cutout_import.py)
+    LOOK = bsets.comic(LOOK)
+    FACES = os.path.join(ROOT, "assets", "cutouts", "faces")
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
 scene = bpy.context.scene
@@ -118,7 +123,11 @@ rigs = {}
 for name, avatar in data["actors"].items():
     cdir = os.path.join(ROOT, "assets", "avatars_classic", avatar)      # real catalogue shirts/pants
     adir = cdir if os.path.isdir(cdir) and not os.environ.get("PAINTED") else os.path.join(ROOT, "assets", "avatars", avatar)
-    rig = rbx_import.import_avatar(adir, name)
+    if CHARS == "cutout":
+        rig = cutout_import.import_cutout(cdir, os.path.join(ROOT, "assets", "cutouts", avatar), FACES, name,
+                                          LOOK.get("char_light", 1.0))
+    else:
+        rig = rbx_import.import_avatar(adir, name)
     rig["root"].rotation_mode = "XYZ"
     rigs[name] = rig
     for ob in rig["collection"].objects:
@@ -404,6 +413,8 @@ for name, rig in rigs.items():
         for n in slot.material.node_tree.nodes:
             if n.type == "TEX_IMAGE":
                 face_nodes[name] = (n, n.image)
+    if rig.get("face_node"):
+        face_nodes[name] = rig["face_node"]
 face_imgs = {}
 
 
@@ -415,6 +426,55 @@ def face_image(fname):
 
 
 # ------------------------------------------------------------------ compositor: bloom + grade
+
+
+def _ink(N, L, rl, cur, ink):
+    """Comic ink lines from the depth and normal passes: |Laplace(1/depth)| x depth is 0 on any flat surface (1/depth
+    is linear across a plane on screen) and big at silhouettes and creases; Sobel on the normals adds the folds."""
+    vl = bpy.context.view_layer
+    vl.use_pass_z = True
+    vl.use_pass_normal = True
+
+    def math(op, a, b=None, clamp=False):
+        m = N.new("ShaderNodeMath")
+        m.operation = op
+        m.use_clamp = clamp
+        for i, v in enumerate((a, b)):
+            if v is None:
+                continue
+            if isinstance(v, (int, float)):
+                m.inputs[i].default_value = v
+            else:
+                L(v, m.inputs[i])
+        return m.outputs[0]
+
+    def filt(kind, x):
+        f = N.new("CompositorNodeFilter")
+        f.inputs["Type"].default_value = kind
+        L(x, f.inputs["Image"])
+        bw = N.new("CompositorNodeRGBToBW")
+        L(f.outputs["Image"], bw.inputs["Image"])
+        return bw.outputs[0]
+
+    z = math("MINIMUM", rl.outputs["Depth"], 1e4)
+    inv = math("DIVIDE", 1.0, z)
+    lap = math("ABSOLUTE", filt("Laplace", inv))
+    d_edge = math("GREATER_THAN", math("MULTIPLY", lap, z), 0.12 / ink.get("depth", 1.0))
+    n_edge = math("GREATER_THAN", filt("Sobel", rl.outputs["Normal"]), 1.2 / ink.get("normal", 1.0))
+    mask = math("MAXIMUM", d_edge, n_edge)
+    grow = int(round(RES[0] / 540.0 * ink.get("width", 1.0))) - 1        # same line weight at 1080 as at 540
+    if grow > 0:
+        de = N.new("CompositorNodeDilateErode")
+        de.inputs["Size"].default_value = grow
+        L(mask, de.inputs["Mask"])
+        mask = de.outputs[0]
+    mx = N.new("ShaderNodeMix")
+    mx.data_type = "RGBA"
+    mx.blend_type = "MIX"
+    L(mask, mx.inputs[0])
+    L(cur, mx.inputs[6])
+    mx.inputs[7].default_value = (0.08, 0.07, 0.09, 1.0)
+    return mx.outputs[2]
 
 
 def build_compositor(lk):
@@ -469,6 +529,13 @@ def build_compositor(lk):
         L(cur, mx.inputs[6])
         mx.inputs[7].default_value = (lift[0], lift[1], lift[2], 1.0)
         cur = mx.outputs[2]
+    if lk.get("posterize"):
+        po = N.new("CompositorNodePosterize")
+        po.inputs["Steps"].default_value = lk["posterize"]
+        L(cur, po.inputs["Image"])
+        cur = po.outputs["Image"]
+    if lk.get("ink"):
+        cur = _ink(N, L, rl, cur, lk["ink"])
     back = N.new("CompositorNodeConvertColorSpace")
     back.from_color_space, back.to_color_space = "sRGB", "Linear Rec.709"
     L(cur, back.inputs["Image"])
@@ -598,6 +665,8 @@ def _apply_frame(scn, *_):
         if name in face_nodes:
             node, orig = face_nodes[name]
             node.image = (face_image(fn) if fn else None) or orig   # None = the avatar's own face
+        if "cutout" in rigs[name]:
+            cutout_import.update(rigs[name], fr["cam"]["pos"], st["loc"], st["yaw"], st["joints"], vis)
     bsets.update_effects(scn.frame_current, data, fr)
     bsets.update_cutaways(fr["cam"]["pos"], fr["cam"].get("target"))
     bsets.apply_shot_hides(fr.get("cut", 0), (scn.frame_current - 1) / data["fps"])   # per shot, never mid-shot

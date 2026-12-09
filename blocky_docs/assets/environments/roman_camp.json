@@ -1,0 +1,71 @@
+{
+ "id": "roman_camp",
+ "builder": "roman_camp",
+ "description": "Roman marching camp near a river: square palisade, gate towers, rows of leather tents, the commander's tent, standards, fires.",
+ "params": {
+  "seed": 7,
+  "river_y": 34.0,
+  "palette": "summer",
+  "fires": [
+   [
+    -6,
+    -6
+   ],
+   [
+    7,
+    5
+   ]
+  ]
+ },
+ "default_variant": "morning",
+ "lighting": "morning_camp",
+ "variants": {
+  "morning": {
+   "lighting": "morning_camp"
+  },
+  "golden": {
+   "lighting": "golden_fog"
+  }
+ },
+ "anchors": {
+  "camp_center": [
+   0,
+   2
+  ],
+  "praetorium": [
+   0,
+   12
+  ],
+  "before_tent": [
+   0,
+   7.5
+  ],
+  "gate": [
+   0,
+   -24
+  ],
+  "outside_gate": [
+   0,
+   -32
+  ],
+  "fire": [
+   -6,
+   -6
+  ],
+  "street_east": [
+   12,
+   0
+  ],
+  "view_from": [
+   30,
+   -40,
+   16
+  ],
+  "view_target": [
+   0,
+   0,
+   1
+  ]
+ },
+ "version": 1
+}

@@ -107,3 +107,20 @@ Run it in the background if you can. If the computer struggles, set `"render_job
   Save it as `bounce/clips/<name>/audio/music.mp3` (no singing!), then run `python make_video.py post <name>` (a
   few seconds; it only redoes the sound and captions).
 - Want changes? Small sound/caption changes: `post`. Picture changes: edit plan.json, `check`, then `final` again.
+
+## Comic style (free "2D characters, 3D camera")
+
+If the user wants the comic-book / flat 2D look (or a free alternative to the paid `make-pin-video`), put
+`"style": "comic"` at the top of plan.json. Everything else is the same: `voice`, `check`, `preview`, `final`.
+
+- The characters become flat 2D puppets drawn by code (ink outlines, flat colours), animated by the same moves.
+  The 3D sets get ink outlines and flatter colour. The first render draws any missing puppets (a few seconds).
+- `check` adds **comic camera warnings**: a new angle every 2 s, and at least one top-down shot
+  (`"height": "top"`), one over-the-shoulder shot (`{"on": "kai", "over": "zoe"}`) and one extreme close-up
+  (`"size": "xclose"`). Fix them like the other problems.
+- To change how a character looks in 2D, edit `assets/cutouts/<avatar>/spec.json` (colours, hair, hat, glasses,
+  beard; set `"auto": false`) and run `python tools/cutout_cast.py <avatar> --redo`. All the options are in
+  that file's docstring.
+- Test it: `python make_video.py demo --comic` (example: `examples/comic_demo/`).
+- Tell the user honestly: it looks like a clean paper-puppet cartoon, simpler than the AI-made pin videos, and
+  it is free.

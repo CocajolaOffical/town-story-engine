@@ -1,0 +1,22 @@
+{
+ "id": "legionary",
+ "name": "Roman legionary",
+ "role": "soldier of Legio XVII-XIX (generic)",
+ "skin": "#c99a74",
+ "hair": "#2e2016",
+ "hair_style": "short",
+ "tunic": "#a3302a",
+ "armor": "segmentata",
+ "armor_color": "#8e9297",
+ "helmet": "galea",
+ "helmet_color": "#9a9da1",
+ "crest": "#b22218",
+ "shield": "scutum",
+ "shield_color": "#9e2820",
+ "weapon": "pilum",
+ "legs": "bare",
+ "shoes": "#3e2716",
+ "belt": "#4a2e1a",
+ "buckle": "#c9a447",
+ "version": 1
+}

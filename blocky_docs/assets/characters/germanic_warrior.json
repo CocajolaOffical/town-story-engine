@@ -1,0 +1,19 @@
+{
+ "id": "germanic_warrior",
+ "name": "Germanic warrior",
+ "role": "tribesman of the revolt (generic)",
+ "skin": "#d9aa84",
+ "hair": "#7a4e24",
+ "hair_style": "long",
+ "beard": "full",
+ "tunic": "#b8925a",
+ "tunic_pattern": "leopard",
+ "shield": "round",
+ "shield_color": "#7a4a26",
+ "weapon": "framea",
+ "legs": "trousers",
+ "trouser_color": "#5a4a38",
+ "shoes": "#3a2a1c",
+ "belt": "#3a2414",
+ "version": 1
+}

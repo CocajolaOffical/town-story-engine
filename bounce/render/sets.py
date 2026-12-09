@@ -115,6 +115,21 @@ def look_for(set_name, override=None):
     return lk
 
 
+def comic(lk):
+    """The comic style on top of a set's own look (day stays day, night stays night): stronger flat colour, no haze
+    or background blur, ink outlines and a few colour steps (blender_render.build_compositor)."""
+    lk = dict(lk)
+    lk.update(sat=lk.get("sat", 1.0) * 1.12, contrast=lk.get("contrast", 0.0) + 0.06, haze=None,
+              bloom=min(lk.get("bloom", 0.0), 0.2), dof=None,
+              ink=dict(width=1.0, depth=1.0, normal=1.0), posterize=10,
+              char_light=0.75 if lk.get("night") or lk.get("name", "").endswith("night") else 1.0)
+    lk["name"] = lk.get("name", "day") + "+comic"
+    return lk
+
+
+LOOKS["comic"] = comic(dict(LOOKS["day"], name="day"))
+
+
 # ------------------------------------------------------------------ basics
 
 

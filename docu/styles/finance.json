@@ -1,0 +1,9 @@
+{
+ "_help": "The finance look. Colours are #rrggbb. Fonts are files in assets/fonts (variable fonts take a weight).",
+ "bg": "#0e1622", "panel": "#16212f", "ink": "#f4f7fb", "muted": "#9fb0c4", "accent": "#2fd18b", "accent2": "#ffb547",
+ "side_a": "#2fd18b", "side_b": "#5aa9ff", "land": "#22324a", "sea": "#0e1622", "river": "#2f4a6b", "coast": "#3c5677",
+ "title_font": ["Inter-var.ttf", 800], "body_font": ["Inter-var.ttf", 500], "label_font": ["Inter-var.ttf", 700],
+ "caption_font": ["Montserrat-900.ttf", 0],
+ "photo_grade": {"sepia": 0.0, "desat": 0.0, "contrast": 1.03, "vignette": 0.25, "grain": 0.0},
+ "chart": ["#2fd18b", "#5aa9ff", "#ffb547", "#ff6b7a", "#b39dff"]
+}

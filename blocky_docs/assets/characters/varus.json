@@ -1,0 +1,23 @@
+{
+ "id": "varus",
+ "name": "Publius Quinctilius Varus",
+ "role": "Roman governor and commander",
+ "skin": "#d2a080",
+ "hair": "#7a746c",
+ "hair_style": "short",
+ "tunic": "#b0302a",
+ "armor": "cuirass",
+ "armor_color": "#b8924a",
+ "helmet": "general",
+ "helmet_color": "#b8924a",
+ "crest": "#c0281c",
+ "cloak": "#8e1c1a",
+ "shield": "none",
+ "weapon": "gladius",
+ "legs": "bare",
+ "shoes": "#4a2e1a",
+ "belt": "#3a2414",
+ "buckle": "#d6aa3c",
+ "note": "Generic Roman commander kit (bronze cuirass, red cloak); not a likeness.",
+ "version": 1
+}

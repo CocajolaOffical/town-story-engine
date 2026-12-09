@@ -76,6 +76,10 @@ def main():
     if args.curves:
         return
 
+    if data.get("chars") == "cutout":                 # comic style: draw any 2D puppets that are missing
+        sys.path.insert(0, os.path.join(os.path.dirname(HERE), "tools"))
+        import cutout_cast
+        cutout_cast.ensure(sorted(set(data["actors"].values())))
     fdir = os.path.join(out, "frames")
     if os.path.isdir(fdir) and not args.frames:
         for f in glob.glob(os.path.join(fdir, "*.png")):

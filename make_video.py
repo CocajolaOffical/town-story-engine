@@ -13,6 +13,8 @@
     python make_video.py final <name>                           1080x1920 final -> bounce/clips/<name>/out.mp4
     python make_video.py cast                                   list the characters you can use
     python make_video.py demo [--final]                         make the built-in test video (checks everything works)
+    python make_video.py demo --comic [--final]                 the same in the free comic style (flat 2D characters
+                                                                in the 3D sets, examples/comic_demo)
     python make_video.py post <name>                            redo grade / captions / sound mix only
     python make_video.py dub <name>_es                          translated copy of a finished clip: needs
                                                                 beats_es.json (one line per source beat); voice from
@@ -160,10 +162,13 @@ def cmd_check(a):
                 print("beat %2d picture waiver %r: %s   <- show the user" % (i, word, why))
             for x in warn:
                 print("beat %2d picture warning: %s" % (i, x))
+    comic = os.path.exists(pp) and json.load(open(pp, encoding="utf8")).get("style") == "comic"
+    built = []
     for i, seg in enumerate(st.SEGMENTS):
         name, t0, t1, set_name = seg[:4]
         os.environ["SEG"] = str(i)
         S = st.build(i)
+        built.append(S)
         msgs = []
         if set_name.replace("_night", "") not in setinfo.SETS and set_name not in setinfo.SETS:
             msgs.append("unknown set %r: build it (render/setlib) first" % set_name)
@@ -184,6 +189,10 @@ def cmd_check(a):
         for m in msgs:
             print("    - " + m)
         bad += len(msgs)
+    if comic:                               # camera rules of the comic style: warnings (fix them if you can)
+        import shot_check
+        for m in shot_check.comic_rules(built):
+            print("comic camera warning: " + m)
     print("\n%d problem(s)" % bad)
 
 
@@ -195,13 +204,14 @@ def _render(a, extra):
 def cmd_demo(a):
     """The test video: copies examples/demo into bounce/clips/demo, then voice, check and a quick render."""
     import shutil
-    d = clip_dir("demo")
+    ex = "comic_demo" if a.comic else "demo"
+    d = clip_dir(ex)
     os.makedirs(os.path.join(d, "audio"), exist_ok=True)
     for f in ("script.txt", "plan.json"):
-        shutil.copy(os.path.join(ROOT, "examples", "demo", f), os.path.join(d, f))
+        shutil.copy(os.path.join(ROOT, "examples", ex, f), os.path.join(d, f))
     if not os.path.exists(os.path.join(d, "story.py")):
         open(os.path.join(d, "story.py"), "w").write(STUB)
-    a.name, a.target, a.redo = "demo", 15.0, False
+    a.name, a.target, a.redo = ex, 15.0, False
     print("1/3 making the voice...")
     cmd_voice(a)
     print("2/3 checking the staging...")
@@ -239,6 +249,7 @@ def main():
     ap.add_argument("--jobs", default=None)
     ap.add_argument("--redo", action="store_true", help="voice: make a new voice even if one exists")
     ap.add_argument("--final", action="store_true", help="demo: full quality 1080x1920")
+    ap.add_argument("--comic", action="store_true", help="demo: the comic style (flat 2D characters)")
     a = ap.parse_args()
     if a.cmd == "cast":
         return cmd_cast()

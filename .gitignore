@@ -5,9 +5,24 @@ settings.json
 __pycache__/
 bounce/clips/*/
 !bounce/clips/.keep
+pins/clips/*/
+!pins/clips/.keep
 bounce/out/
+assets/cutouts/
 cast_lineup.png
 *.log
 
 # your own recording notes
 FILMING_NOTES.md
+
+# documentary videos: made while building
+docu/projects/
+docu/cache/
+docu/samples/*/en/
+docu/samples/*/fr/
+docu/samples/*/assets.json
+
+# blocky docs: everything made by runs
+blocky_docs/output/
+__pycache__/
+blocky_docs/samples/*/research/

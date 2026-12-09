@@ -367,6 +367,28 @@ walls with ivy, a real random grid maze, lanterns, moon fills, houses, the tiny 
 - **Cast**: `gary` (long grey beard) and `pizza_guy` (red cap, beard).
 - **Test**: `python bounce/run.py bounce/scenes/gktest.py ...` renders the Gatekeeper.
 
+## 3b. Comic style: flat 2D characters in the 3D sets (free)
+
+`"style": "comic"` at the top of plan.json. The cast is drawn as flat comic puppets (`tools/cutout_cast.py`: six
+pieces per character, 5 drawn views mirrored to 8, ink outline, flat colours, one shade band; faces are separate
+pictures with the same 23 names as the 3D faces) and posed by the same joints, so every verb, face swap and camera
+move works. The renderer (`blender/cutout_import.py`) shows the view that faces the camera (front, three-quarter,
+side, back; a turned head picks its own) and leans a puppet back a little when the camera looks down on it, so a
+top-down shot still reads. The set keeps its own look (day, night, interior) and gets ink outlines from the depth
+and normal passes, a few colour steps, no haze and no background blur (`sets.comic`).
+
+Camera rules for this style (from the "it's not the drawings, it's the camera" method), reported by `check` as
+comic camera warnings:
+- a new angle at least every 2 s;
+- at least one top-down shot (`"height": "top"`), one over-the-shoulder shot
+  (`{"at": "w3", "on": "kai", "over": "zoe", "side": "right"}`, `"ots_size"` 0.3-0.7 sets the distance) and one
+  extreme close-up into the eyes (`"size": "xclose"`), each at a strong moment.
+
+Change a character's 2D look in `assets/cutouts/<avatar>/spec.json` (made automatically from the 3D character;
+set `"auto": false` to keep your edits), then `python tools/cutout_cast.py <avatar> --redo`.
+`python tools/cutout_cast.py --lineup` draws everyone into `assets/cutouts/lineup.png`. Example:
+`examples/comic_demo/`, or `python make_video.py demo --comic`.
+
 ## 4. Render
 
 ```

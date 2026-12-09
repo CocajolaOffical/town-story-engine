@@ -1,0 +1,56 @@
+# Apple Silicon MacBook profile (16 GB unified memory). Chosen automatically on macOS/arm64 by
+# src/render_engine.py (scripts/hardware_monitor.py does the detection). Values below are the ones you asked
+# for; run `python blocky_docs/src/main.py benchmark` on the Mac before trusting the final-render numbers.
+
+hardware:
+  platform: macOS
+  architecture: arm64
+  unified_memory_gb: 16
+
+  max_blender_workers: 1
+  max_concurrent_heavy_tasks: 1
+
+  memory:
+    monitor_interval_seconds: 5
+    warning_threshold_percent: 75
+    critical_threshold_percent: 88
+    pause_new_tasks_on_critical: true
+
+blender:
+  engine: BLENDER_EEVEE_NEXT
+
+  preview:
+    resolution_x: 1280
+    resolution_y: 720
+    percentage: 50
+    fps: 24
+
+  standard:
+    resolution_x: 1920
+    resolution_y: 1080
+    percentage: 100
+    fps: 24
+
+  quality:
+    preview_samples: 8
+    final_samples: 16
+
+  optimization:
+    reuse_assets: true
+    use_instancing: true
+    cache_scenes: true
+    simplify_geometry: true
+    disable_unnecessary_effects: true
+
+video:
+  codec_preference: h264_videotoolbox
+  fallback_codec: libx264
+  audio_codec: aac
+  audio_bitrate: 192k
+  pixel_format: yuv420p
+
+production:
+  scene_rendering: sequential
+  save_completed_scenes: true
+  resume_failed_projects: true
+  generate_preview_before_final: true

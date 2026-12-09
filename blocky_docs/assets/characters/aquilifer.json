@@ -1,0 +1,23 @@
+{
+ "id": "aquilifer",
+ "name": "Eagle-bearer (aquilifer)",
+ "role": "carries the legion's eagle standard",
+ "skin": "#c08a66",
+ "hair": "#2a1c12",
+ "hair_style": "short",
+ "beard": "short",
+ "tunic": "#a3302a",
+ "armor": "mail",
+ "armor_color": "#868a8f",
+ "helmet": "galea",
+ "helmet_color": "#9a9da1",
+ "crest": "#b22218",
+ "cloak": "#6e4a2a",
+ "fur_collar": "#8a6a3a",
+ "shield": "none",
+ "weapon": "eagle",
+ "legs": "bare",
+ "shoes": "#3e2716",
+ "belt": "#4a2e1a",
+ "version": 1
+}

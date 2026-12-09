@@ -1,0 +1,44 @@
+https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/calculate-room.html
+(page text as read on 2026-12-07, main content; Canada Revenue Agency, date modified 2026-02-20)
+Calculate your TFSA contribution room
+
+2026 TFSA dollar limit
+The TFSA dollar limit for 2026 is $7,000. The dollar limit is added to your contribution room on January 1, 2026.
+
+Calculate your room before you contribute
+The most reliable way to know how much you can contribute to your tax-free savings account (TFSA) is to calculate how much available contribution room you have. Your available room is the total you can contribute whether you have one TFSA or several.
+
+Your contribution room can change
+When you contribute to your TFSA, it reduces your available contribution room immediately by the same amount that you contributed. (However, this is not immediately updated in your CRA account.)
+When you withdraw from your TFSA, you will regain the same amount as new available contribution room on January 1 of the following year. The annual dollar limit will also be added to your available room at the same time.
+If you contribute more than your available room, you will be taxed on the excess amount.
+
+Use your own financial records
+Use your own financial records to calculate your available contribution room, not the information in your CRA account.
+The TFSA information in your CRA account is only updated once per year in the spring with your transactions of the previous year. This update occurs after your TFSA issuer reports your transactions to us for that year.
+
+How your room is calculated
+Your TFSA contribution room is the total of the following:
+The TFSA dollar limit of the current calendar year
++ Any unused contribution room from previous years
++ Any withdrawals made the previous year
+- Any contributions already made this year
+= Your available contribution room
+
+Example: How to calculate contribution room
+From 2015 until the end of 2024, Alex contributes the maximum TFSA dollar limit each year. As a result, their unused TFSA contribution room at the end of 2024 is zero.
+Alex's available contribution room at the beginning of 2025 is $7,000 (the 2025 TFSA dollar limit).
+On June 15, 2025, they contribute $1,000. This counts immediately against their available room.
+2025: $7,000 available contribution room at the start of 2025 - $1,000 contribution = $6,000 unused contribution room (still available)
+On October 26, 2025, they withdraw $4,000. This will count towards next year's contribution room, but does not affect this year's room. Alex does not make any other transactions that year. Their unused TFSA contribution room at the end of 2025 is $6,000.
+At the beginning of 2026, Alex correctly calculates their TFSA contribution room as follows:
+2026: $6,000 unused contribution room at the end of 2025 + $4,000 2025 withdrawal + $7,000 2026 dollar limit = $17,000 available contribution room at the start of 2026
+
+Example: Your CRA account may not have your complete TFSA information
+Moira, a resident of Canada, turns 18 in August 2023.
+In July 2024, she opens a TFSA and contributes $13,500, which is the maximum she was allowed to contribute based on the annual TFSA dollar limit for 2023 ($6,500) and 2024 ($7,000).
+Moira checks her CRA account that day to confirm her contribution room, and the amount displayed is $20,500.
+In February 2025, thinking she has $20,500 available room, Moira makes a $11,000 contribution. Unfortunately, this leads to a $4,000 excess that is is subject to the tax on excess amounts.
+When Moira accesses her CRA account on January 1, she does not realize that the TFSA contribution room does not yet reflect all the transactions she made the year before. This is because her financial institution has not yet submitted information about her transactions.
+Financial institutions only send transaction information for a given calendar year at the end of February of the following year.
+If you have more than one TFSA, be sure to consider all the financial statements you receive from all issuers to get your complete TFSA information.
