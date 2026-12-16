@@ -995,6 +995,19 @@
     "verb:run",
     "prop:finish_ribbon"
    ]
+  },
+  {
+   "words": [
+    "money",
+    "cash",
+    "dollar",
+    "dollars",
+    "rich"
+   ],
+   "need": [
+    "held:cash",
+    "prop:money_pile"
+   ]
   }
  ]
 }

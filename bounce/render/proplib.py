@@ -606,12 +606,31 @@ def finish_ribbon(k):
         k.box((0.45, 0.22, 0.45), (x * 1.1, 0.02, 4.3), "#111827" if x % 2 else "#ffffff", rough=0.6, bevel=0.0)
 
 
+def cash(k):
+    """A fanned stack of green dollar bills (hand)."""
+    for i, a in enumerate((-14, 0, 14)):
+        k.box((1.7, 0.03, 0.85), (0.0, -0.04 * i, 0.5), "#4ade80" if i % 2 else "#22c55e", rot=(0, a, 0), bevel=0.01)
+    k.box((0.6, 0.05, 0.6), (0, 0.04, 0.5), "#166534", bevel=0.0)          # middle bill's seal
+    k.box((0.24, 0.12, 0.9), (0, -0.04, 0.5), "#fde68a", bevel=0.0)                        # paper band
+
+
+def money_pile(k):
+    """Bills scattered on the ground with two stacks (floor)."""
+    rng = random.Random(7)
+    for _ in range(14):
+        k.box((0.9, 0.45, 0.03), (rng.uniform(-1.1, 1.1), rng.uniform(-1.1, 1.1), 0.02 + rng.uniform(0, 0.04)),
+              rng.choice(("#22c55e", "#4ade80", "#16a34a")), rot=(0, 0, rng.uniform(0, 180)), bevel=0.0)
+    for (x, y, h) in ((-0.4, 0.2, 0.35), (0.5, -0.3, 0.25)):
+        k.box((0.9, 0.45, h), (x, y, h / 2 + 0.05), "#22c55e", bevel=0.02)
+        k.box((0.18, 0.47, h + 0.01), (x, y, h / 2 + 0.05), "#fde68a", bevel=0.0)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}
+    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon cash money_pile").split()}
 
 
 def build(name, parent=None):
