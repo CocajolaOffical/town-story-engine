@@ -236,7 +236,9 @@ actor and the distance to the camera.
   Someone helping a fallen person stands ~6 studs from the faller's start mark.
 - **Vehicles:** use the procedural `school_bus()` (sets_school), not catalogue vehicle models (they render broken).
   Before using any other catalogue model, check it with `tools/model_preview.py`.
-- **Signs:** keep window sills, trims and other boxes out of the area in front of text.
+- **Signs:** keep window sills, trims and other boxes out of the area in front of text. A floating sign's `txt`
+  child must use local `Z = 0`, matching the `sign` parent/panel centre; preserve its X/Y placement. Do not reintroduce
+  the old negative-Z baseline offset—numbers, title cards and thought/rule signs must read as vertically centred.
 - **Dark scenes:** night looks must keep faces readable (hall_night: ambient 0.9, lights 0.4).
 - **Sound balance:** effects calibrated to peak about 5 dB over the voice RMS. Footsteps are light (walk 0.14), the
   music bed is 21 dB under the voice, ambience 26-34 dB under. Effects support the voice and never compete with it.
