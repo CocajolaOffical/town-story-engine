@@ -1,6 +1,6 @@
 """Vivid colour grade applied to rendered frames (post, no re-render needed).
 
-    python bounce/tools/grade.py <src_dir> <dst_dir> [--preset vivid] [--jobs N]
+    python bounce/tools/grade.py <src_dir> <dst_dir> [--preset vivid] [--jobs N] [--backend cpu|auto|opencl]
 
 Target look (user references 2026-11-18): saturated, contrasty, warm-lit Roblox renders - bright colour that
 reads instantly on a phone, never flat or washed. Order of operations, in display (sRGB) space:
@@ -8,6 +8,10 @@ reads instantly on a phone, never flat or washed. Order of operations, in displa
   2. S-curve contrast pivoting on mid grey, with a slightly deeper black point
   3. vibrance: muted colours get a big chroma boost, already-strong colours a small one (no clipping skin/red)
   4. warmth on everything that is not sky-blue (warm subjects against a cool sky = complementary contrast)
+
+The NumPy path is the reference and stays the default. --backend opencl uses the
+optional OpenCV UMat/OpenCL implementation in grade_opencl.py; --backend auto
+uses OpenCL when available and falls back to the NumPy path otherwise.
 """
 import argparse
 import glob
@@ -66,10 +70,43 @@ def _one(job):
     cv2.imwrite(dst, (out[..., ::-1] * 255 + 0.5).astype(np.uint8))
 
 
-def grade_files(pairs, preset="vivid", jobs=None):
+def grade_files(pairs, preset="vivid", jobs=None, backend="cpu"):
+    """Grade (src, dst) PNG pairs in parallel.
+
+    backend="cpu" (default) is the original NumPy/OpenCV implementation.
+    backend="opencl" requires OpenCV UMat/OpenCL; backend="auto" uses it when
+    available and otherwise falls back to CPU.  Six GPU feeding threads gave
+    the best throughput on an RX 6600 XT: the colour maths is on the GPU while
+    PNG decode/encode still uses the CPU.
+    """
+    if backend not in ("cpu", "auto", "opencl"):
+        raise ValueError("backend must be cpu, auto or opencl")
+    work = [(s, d, preset) for s, d in pairs]
+    if not work:
+        return
+    if backend != "cpu":
+        import grade_opencl
+        usable, why = grade_opencl.opencl_available()
+        if usable:
+            workers = jobs or min(6, max(1, os.cpu_count() or 1))
+
+            def _one_gpu(job):
+                try:
+                    grade_opencl.grade_one_gpu(job[0], job[1], PRESETS[job[2]])
+                except cv2.error:
+                    if backend == "opencl":         # explicitly requested: surface the driver error
+                        raise
+                    _one(job)                      # auto: keep the render alive on CPU
+
+            with ThreadPoolExecutor(workers) as ex:
+                list(ex.map(_one_gpu, work))
+            return
+        if backend == "opencl":
+            raise RuntimeError("OpenCL colour grading is unavailable: %s" % why)
+        print("OpenCL colour grading unavailable (%s); using CPU." % why)
     # threads, not processes: numpy/cv2 release the GIL, and this is safe to call from any script on Windows
     with ThreadPoolExecutor(jobs or max(1, (os.cpu_count() or 2) - 1)) as ex:
-        list(ex.map(_one, [(s, d, preset) for s, d in pairs]))
+        list(ex.map(_one, work))
 
 
 if __name__ == "__main__":
@@ -78,8 +115,10 @@ if __name__ == "__main__":
     ap.add_argument("dst")
     ap.add_argument("--preset", default="vivid")
     ap.add_argument("--jobs", type=int, default=None)
+    ap.add_argument("--backend", choices=["cpu", "auto", "opencl"], default="cpu",
+                    help="cpu (default/reference), auto (OpenCL with CPU fallback), or opencl (require GPU path)")
     a = ap.parse_args()
     os.makedirs(a.dst, exist_ok=True)
     fs = sorted(glob.glob(os.path.join(a.src, "*.png")))
-    grade_files([(f, os.path.join(a.dst, os.path.basename(f))) for f in fs], a.preset, a.jobs)
+    grade_files([(f, os.path.join(a.dst, os.path.basename(f))) for f in fs], a.preset, a.jobs, a.backend)
     print("graded", len(fs))

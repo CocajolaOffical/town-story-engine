@@ -388,6 +388,24 @@ Steps, in order:
 The raw segment frames stay in `segs/` without grading or captions, so the look and the captions can change without
 re-rendering.
 
+### Optional OpenCL colour grade
+
+The NumPy grade stays the default and the reference. On a computer with a working OpenCL driver, colour grading can
+run its float image maths on the GPU while PNG decode/encode stays on the CPU:
+
+```
+python make_video.py post <name> --grade-backend auto       # use OpenCL when available, otherwise CPU
+python make_video.py final <name> --grade-backend auto
+python bounce/tools/grade.py <src_dir> <dst_dir> --backend opencl --jobs 6
+```
+
+`cpu` is the default. `auto` tries OpenCL and falls back to the CPU path if OpenCL is unavailable or a GPU operation
+fails. `opencl` requires the GPU path and reports an error instead of falling back. The GPU path uses OpenCV UMat
+(OpenCL), not CUDA, so it is not specific to one graphics-card maker; CPU fallback means a missing OpenCL driver
+never breaks rendering. On an AMD RX 6600 XT, grading 2081 full-HD frames took 108.0 s with six threads versus
+355.4 s for the original CPU path, with at most a one-level (0-255) rounding difference from the reference output.
+Other GPUs and drivers have not been benchmarked here.
+
 ## 5. Check before delivering
 
 **The picture shows what the line says (rule 2026-11-19).** Every object, place and action a line names is on
