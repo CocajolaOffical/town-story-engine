@@ -33,6 +33,8 @@ ap.add_argument("--only-post", action="store_true")
 ap.add_argument("--ambience", action="store_true", help="add per-set ambience beds (off by default: user 2026-11-18)")
 ap.add_argument("--jobs", type=int, default=3, help="segments rendered at the same time")
 ap.add_argument("--grade", default="vivid", help="colour grade preset from grade.py, or none")
+ap.add_argument("--grade-backend", choices=["cpu", "auto", "opencl"], default="cpu",
+                help="colour grade on cpu (default), auto (OpenCL with CPU fallback), or opencl")
 ap.add_argument("--music-db", default="21", help="music bed level under the voice, dB")
 args = ap.parse_args()
 clip = os.path.abspath(args.clip)
@@ -93,7 +95,7 @@ for i, (name, t0, t1, set_name, fn) in enumerate(story.SEGMENTS):
             sfx.append([round(base + e["t"], 3), e["name"], e.get("gain", 1.0), e.get("dur")])
 if args.grade != "none":
     import grade
-    grade.grade_files(pairs, args.grade)
+    grade.grade_files(pairs, args.grade, backend=args.grade_backend)
 else:
     for s, d in pairs:
         shutil.copyfile(s, d)
