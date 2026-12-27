@@ -332,7 +332,7 @@ def _bug_update(name, st, vis, t_now):
             o.hide_render = (not vis) or w <= 0.02
 
 
-# holes: anyone below the floor stands in a visible pit (dark hole + cracked rim chunks) that follows them
+# Holes follow intentional sinking, independent of gait and landing motion.
 HOLES = {}
 
 
@@ -373,8 +373,16 @@ def _make_hole(aname):
     HOLES[aname] = (root, objs)
 
 
+def _pit_depth(st):
+    if not st:
+        return 0.0
+    # Older bakes and hand-written scenes can animate root Z directly.
+    depth = st.get("sink_depth", -st["loc"][2])
+    return depth if depth > 0.08 and st["loc"][2] < -0.08 else 0.0
+
+
 for aname in rigs:
-    if any(fr["actors"].get(aname, {}).get("loc", (0, 0, 0))[2] < -0.08 for fr in frames):
+    if any(_pit_depth(fr["actors"].get(aname)) for fr in frames):
         _make_hole(aname)
 
 GROUND = {}      # (round x, round y) -> top of the floor there (sidewalks and paths sit above z = 0)
@@ -580,8 +588,8 @@ def _apply_frame(scn, *_):
                 o.hide_render = not show
         if name in HOLES:
             root, objs = HOLES[name]
-            depth = -st["loc"][2]
-            show = vis and depth > 0.08
+            depth = _pit_depth(st)
+            show = vis and depth > 0
             for o in objs:
                 o.hide_render = not show
             if show:
@@ -609,7 +617,7 @@ HOLE_Z = {}                         # (actor, frame) -> floor height under that 
 for _fi, _fr in enumerate(frames):
     for _n in HOLES:
         _st = _fr["actors"].get(_n)
-        if _st and _st["loc"][2] < -0.08:
+        if _pit_depth(_st):
             HOLE_Z[(_n, _fi + 1)] = _ground_z(_st["loc"][0], _st["loc"][1])
 bpy.app.handlers.frame_change_pre.append(_apply_frame)
 

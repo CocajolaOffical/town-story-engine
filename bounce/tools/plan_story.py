@@ -359,7 +359,7 @@ def _sink_layer(a):
                 break
             else:
                 break
-        return {"root.z": -d} if d else {}
+        return {"root.z": -d, "root.sink": d} if d else {}
 
 
 # ------------------------------------------------------------------ cooties: bug stages + flying (2026-11-19)
@@ -455,6 +455,7 @@ def build_beat(plan, i):
     f0, f1 = frames_of(b["_t0"], b["_t1"])
     T0 = f0 / FPS
     S = anim.Scene("beat_%02d" % i, duration=(f1 - f0) / FPS, set_name=b.get("set", "baseplate"))
+    S.explicit_pits = True  # Only authored sinking should break the floor, including for extras.
     if b.get("look"):
         S.look = b["look"]
     cast = plan.p["cast"]
