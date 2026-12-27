@@ -211,7 +211,7 @@ def school_hall(rng, lk):
                 B.box((mid, y + f * 0.1, 5.2), (g1 - g0 - 0.6, 0.2, 4.4), trim)
                 B.box((mid, y + f * 0.2, 5.2), (g1 - g0 - 1.0, 0.12, 4.0), cork)
                 for k in range(9):
-                    B.box((mid + rng.uniform(-2.4, 2.4), y + f * 0.3, 5.2 + rng.uniform(-1.4, 1.4)),
+                    B.box((mid + rng.uniform(-2.4, 2.4), y + f * (0.3 + k * 0.005), 5.2 + rng.uniform(-1.4, 1.4)),
                           (rng.uniform(0.7, 1.2), 0.04, rng.uniform(0.8, 1.3)), rng.choice(paper))
                 posters(B, rng, g0, g1, y, 8.2, 11.4, f, pcols, every=(4, 5))
             elif kind == "fountain":
@@ -608,7 +608,7 @@ def school_front(rng, lk):
     # entrance: pillars, canopy, glass doors, steps
     B.box((0, Y0 + 0.2, 4.8), (11.0, 0.4, 9.6), frame)
     for k in (-1, 1):
-        B.box((k * 2.4, Y0 + 0.3, 4.3), (4.4, 0.2, 8.6), glass)
+        B.box((k * 2.4, Y0 + 0.35, 4.3), (4.4, 0.2, 8.6), glass)
         B.box((k * 6.6, Y0 + 5.0, 5.5), (1.2, 1.2, 11.0), trim)
     B.box((0, Y0 + 3.0, 11.2), (16.0, 7.0, 0.8), trim)
     for k in range(3):
@@ -622,8 +622,8 @@ def school_front(rng, lk):
     flag.box((-20.2, -29.0, 16.4), (3.4, 0.08, 2.2), mat("flag", "#ef4444", 0.6))
     flag.box((-21.3, -29.0, 16.95), (1.2, 0.09, 1.1), mat("flag2", "#2563eb", 0.6))
     flag.box((24.0, -27.5, 2.6), (12.0, 0.6, 3.4), mat("signboard", "#14532d", 0.6))
-    flag.box((19.0, -27.5, 0.8), (0.6, 0.6, 1.6), concrete)
-    flag.box((29.0, -27.5, 0.8), (0.6, 0.6, 1.6), concrete)
+    flag.box((19.0, -27.5, 0.8), (0.6, 0.5, 1.6), concrete)
+    flag.box((29.0, -27.5, 0.8), (0.6, 0.5, 1.6), concrete)
     for k in range(6):
         flag.box((-40.0 + k * 1.4, -29.5, 1.0), (0.15, 2.4, 2.0), mat("rack", "#64748b", 0.4))
     flag.build()
